@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-11-28",
-  "github": "2026-11-28",
-  "leetcode": "2026-11-28",
-  "packages": "2026-11-28",
-  "podcast": "2026-11-28",
-  "research": "2026-11-28"
+  "blog": "2026-11-29",
+  "github": "2026-11-29",
+  "leetcode": "2026-11-29",
+  "packages": "2026-11-29",
+  "podcast": "2026-11-29",
+  "research": "2026-11-29"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-11-29",
+    "title": "Hot take: llama.cpp hitting 1.0 matters more for local AI than most model launches this month",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-llamacpp-hitting-10-matters-more-for-local-ai-than-most-model"
+   },
    {
     "date": "2026-11-28",
     "title": "Hot take: a delayed EU AI Act deadline is not a delayed risk, it is free time to build your evidence trail",
@@ -28,17 +33,12 @@
     "date": "2026-11-25",
     "title": "Hot take: California's OpenAI lawsuit shows a sandbox you have not tried to escape is just a guess",
     "url": "https://pranaymahendrakar.com/blog/hot-take-californias-openai-lawsuit-shows-a-sandbox-you-have-not-tried"
-   },
-   {
-    "date": "2026-11-24",
-    "title": "Hot take: open weights are now a policy question, and your architecture is your answer",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-open-weights-are-now-a-policy-question-and-your-architecture-"
    }
   ]
  },
  "github": {
   "contributions": 9432,
-  "first_sunday": "2025-11-23",
+  "first_sunday": "2025-11-30",
   "followers": 15,
   "languages": [
    {
@@ -80,15 +80,6 @@
   "repos": 1382,
   "stars": 85,
   "weeks": [
-   [
-    15,
-    15,
-    11,
-    13,
-    13,
-    15,
-    9
-   ],
    [
     12,
     14,
@@ -556,6 +547,15 @@
     0,
     0,
     1
+   ],
+   [
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 180,
+  "count": 182,
   "latest": [
+   {
+    "date": "2026-11-29",
+    "doi": "https://doi.org/10.5281/zenodo.24638479",
+    "title": "An Unasked Question Is Not a Missed One: What a Value-of-Information Account of Clarification in Language-Model Agents Requires, Why Ambiguity Benchmarks Score a Different Quantity, and the Fallback Term That Decides Whether Asking Less Is a Failure",
+    "url": "https://research.pranaymahendrakar.com/p/an-unasked-question-is-not-a-missed-one"
+   },
+   {
+    "date": "2026-11-28",
+    "doi": "https://doi.org/10.5281/zenodo.24629816",
+    "title": "A Lost Neighbour Is Not Always Collateral: What the Erase-Preserve Trade-off in Text-to-Image Concept Erasure Establishes, Why Overlap Bounds, Recovery Probes and Precision Methods Fix the Erased Concept Differently, and the Matched Evaluation That Would Separate Forced Loss From Chosen Loss",
+    "url": "https://research.pranaymahendrakar.com/p/a-lost-neighbour-is-not-always-collateral"
+   },
    {
     "date": "2026-11-28",
     "doi": "https://doi.org/10.5281/zenodo.24613039",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24573054",
     "title": "A Portable Encoder Is Not a Portable Rule: What Frozen Earth-Observation Embeddings Carry Across Regions, Why Recovery From a Few Target Labels Does Not Locate a Cross-Region Loss, and the Controls That Would Separate Readout, Shift and Place",
     "url": "https://research.pranaymahendrakar.com/p/a-portable-encoder-is-not-a-portable-rule"
-   },
-   {
-    "date": "2026-11-26",
-    "doi": "https://doi.org/10.5281/zenodo.24565011",
-    "title": "A Residue Is Not a Recurrence: What 'Reinforcement Learning Alone' Shows About Information Carried in a Streamed KV Cache After Context Compaction, Why Presence, Use, Channel and Benefit Are Separate Claims, and the Re-Prefill and Cache-Swap Controls That Would Tell Them Apart",
-    "url": "https://research.pranaymahendrakar.com/p/a-residue-is-not-a-recurrence"
-   },
-   {
-    "date": "2026-11-26",
-    "doi": "https://doi.org/10.5281/zenodo.24545381",
-    "title": "A Likelihood Ratio Is Not a Whole Reading: What Class-Conditional Guard Models Change About Shortcuts, Calibration and Position, Why the Generative-Classifier Evidence Does Not Transfer to a Discriminatively Trained Ratio, and the Matched Comparison That Would Assign the Gains",
-    "url": "https://research.pranaymahendrakar.com/p/a-likelihood-ratio-is-not-a-whole-reading"
    }
   ]
  }
