@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-11-29",
-  "github": "2026-11-29",
-  "leetcode": "2026-11-29",
-  "packages": "2026-11-29",
-  "podcast": "2026-11-29",
-  "research": "2026-11-29"
+  "blog": "2026-11-30",
+  "github": "2026-11-30",
+  "leetcode": "2026-11-30",
+  "packages": "2026-11-30",
+  "podcast": "2026-11-30",
+  "research": "2026-11-30"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-11-30",
+    "title": "Hot take: the 2 December AI watermarking deadline is an engineering problem, not a legal one",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-the-2-december-ai-watermarking-deadline-is-an-engineering-pro"
+   },
    {
     "date": "2026-11-29",
     "title": "Hot take: llama.cpp hitting 1.0 matters more for local AI than most model launches this month",
@@ -28,16 +33,11 @@
     "date": "2026-11-26",
     "title": "Hot take: Meta's paused scraping terms prove your data policy is only as strong as someone else's contract",
     "url": "https://pranaymahendrakar.com/blog/hot-take-metas-paused-scraping-terms-prove-your-data-policy-is-only-as"
-   },
-   {
-    "date": "2026-11-25",
-    "title": "Hot take: California's OpenAI lawsuit shows a sandbox you have not tried to escape is just a guess",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-californias-openai-lawsuit-shows-a-sandbox-you-have-not-tried"
    }
   ]
  },
  "github": {
-  "contributions": 9432,
+  "contributions": 9341,
   "first_sunday": "2025-11-30",
   "followers": 15,
   "languages": [
@@ -550,7 +550,7 @@
    ],
    [
     0,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 182,
+  "count": 184,
   "latest": [
+   {
+    "date": "2026-11-30",
+    "doi": "https://doi.org/10.5281/zenodo.24665342",
+    "title": "A Reworded Question Is Not a Repaired Model: What a Gain Under Prompt Perturbation Shows About Bias and Hallucination, Why the Paraphrase-Robustness Literature Records the Opposite Sign, and the Reference-Free Design That Would Separate Mitigation From Prompt Variance",
+    "url": "https://research.pranaymahendrakar.com/p/a-reworded-question-is-not-a-repaired-model"
+   },
+   {
+    "date": "2026-11-29",
+    "doi": "https://doi.org/10.5281/zenodo.24654064",
+    "title": "A Permitted Solution Is Not a Reached One: What Function-Preserving Walks Through Weight Space Show About Representational Convergence, Why Seed Studies and Null-Space Studies Disagree About What Scale Does to the Solution Space, and the Controls That Would Separate What a Task Allows From What Training Selects",
+    "url": "https://research.pranaymahendrakar.com/p/a-permitted-solution-is-not-a-reached-one"
+   },
    {
     "date": "2026-11-29",
     "doi": "https://doi.org/10.5281/zenodo.24638479",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24613039",
     "title": "An Equivalent Schema Is Not an Equivalent Task: What Tool-Schema Sensitivity Measures in Language-Model Agents, Why Invariance Training and Interface Adaptation Prescribe Opposite Fixes for the Same Variance, and the Decomposition That Would Assign It",
     "url": "https://research.pranaymahendrakar.com/p/an-equivalent-schema-is-not-an-equivalent-task"
-   },
-   {
-    "date": "2026-11-27",
-    "doi": "https://doi.org/10.5281/zenodo.24593788",
-    "title": "A Selected Score Is Not a Held-Out Score: What Agent-Designed and Meta-Learned Optimizers Show About Leaving the Problems They Were Built On, Why Selection on the Reported Test Set and a Re-Run Design Loop Do Not Measure Transfer, and the Protocol That Would",
-    "url": "https://research.pranaymahendrakar.com/p/a-selected-score-is-not-a-held-out-score"
-   },
-   {
-    "date": "2026-11-27",
-    "doi": "https://doi.org/10.5281/zenodo.24573054",
-    "title": "A Portable Encoder Is Not a Portable Rule: What Frozen Earth-Observation Embeddings Carry Across Regions, Why Recovery From a Few Target Labels Does Not Locate a Cross-Region Loss, and the Controls That Would Separate Readout, Shift and Place",
-    "url": "https://research.pranaymahendrakar.com/p/a-portable-encoder-is-not-a-portable-rule"
    }
   ]
  }
