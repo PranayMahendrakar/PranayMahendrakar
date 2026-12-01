@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-11-30",
-  "github": "2026-11-30",
-  "leetcode": "2026-11-30",
-  "packages": "2026-11-30",
-  "podcast": "2026-11-30",
-  "research": "2026-11-30"
+  "blog": "2026-12-01",
+  "github": "2026-12-01",
+  "leetcode": "2026-12-01",
+  "packages": "2026-12-01",
+  "podcast": "2026-12-01",
+  "research": "2026-12-01"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-01",
+    "title": "Hot take: \"10 gigawatts secured\" is a procurement headline, not capacity you can build on",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-10-gigawatts-secured-is-a-procurement-headline-not-capacity-y"
+   },
    {
     "date": "2026-11-30",
     "title": "Hot take: the 2 December AI watermarking deadline is an engineering problem, not a legal one",
@@ -28,16 +33,11 @@
     "date": "2026-11-27",
     "title": "Hot take: the UK's AI cyber warning is really a patching and architecture problem",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-uks-ai-cyber-warning-is-really-a-patching-and-architectur"
-   },
-   {
-    "date": "2026-11-26",
-    "title": "Hot take: Meta's paused scraping terms prove your data policy is only as strong as someone else's contract",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-metas-paused-scraping-terms-prove-your-data-policy-is-only-as"
    }
   ]
  },
  "github": {
-  "contributions": 9341,
+  "contributions": 9342,
   "first_sunday": "2025-11-30",
   "followers": 15,
   "languages": [
@@ -550,8 +550,8 @@
    ],
    [
     0,
+    1,
     0,
-    null,
     null,
     null,
     null,
@@ -594,8 +594,26 @@
   ]
  },
  "research": {
-  "count": 184,
+  "count": 187,
   "latest": [
+   {
+    "date": "2026-12-01",
+    "doi": "https://doi.org/10.5281/zenodo.24719374",
+    "title": "A Shorter Path Is Not a Higher Ceiling: What a Skill Bank That Halves an Agent's Coding Time but Barely Moves Its Pass Rate Shows, Why Curated and Self-Distilled Skills Disagree About Success, and the Specificity and Budget Controls That Would Separate Transfer From Leakage",
+    "url": "https://research.pranaymahendrakar.com/p/a-shorter-path-is-not-a-higher-ceiling"
+   },
+   {
+    "date": "2026-12-01",
+    "doi": "https://doi.org/10.5281/zenodo.24701397",
+    "title": "A Gate Is Not a Detector: What the Choice Between Mandatory Checks and a Weighted Risk Score Decides About an LLM Agent's Authority, Why Optimal Monitor Fusion Is Compensatory, and the Coverage, Correlation and Review Capacity No Decision Rule Supplies",
+    "url": "https://research.pranaymahendrakar.com/p/a-gate-is-not-a-detector-what-the-choice-between-mandatory"
+   },
+   {
+    "date": "2026-11-30",
+    "doi": "https://doi.org/10.5281/zenodo.24685642",
+    "title": "A Validated Judge Is Not a Valid Test: Why Human-LLM Agreement Does Not Bound the False-Positive Rate of Comparisons Run on Judge Scores, What Prediction-Powered Corrections Buy at the Sample Sizes Evaluations Use, and the Reporting That Would Price What Remains",
+    "url": "https://research.pranaymahendrakar.com/p/a-validated-judge-is-not-a-valid-test"
+   },
    {
     "date": "2026-11-30",
     "doi": "https://doi.org/10.5281/zenodo.24665342",
@@ -607,24 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24654064",
     "title": "A Permitted Solution Is Not a Reached One: What Function-Preserving Walks Through Weight Space Show About Representational Convergence, Why Seed Studies and Null-Space Studies Disagree About What Scale Does to the Solution Space, and the Controls That Would Separate What a Task Allows From What Training Selects",
     "url": "https://research.pranaymahendrakar.com/p/a-permitted-solution-is-not-a-reached-one"
-   },
-   {
-    "date": "2026-11-29",
-    "doi": "https://doi.org/10.5281/zenodo.24638479",
-    "title": "An Unasked Question Is Not a Missed One: What a Value-of-Information Account of Clarification in Language-Model Agents Requires, Why Ambiguity Benchmarks Score a Different Quantity, and the Fallback Term That Decides Whether Asking Less Is a Failure",
-    "url": "https://research.pranaymahendrakar.com/p/an-unasked-question-is-not-a-missed-one"
-   },
-   {
-    "date": "2026-11-28",
-    "doi": "https://doi.org/10.5281/zenodo.24629816",
-    "title": "A Lost Neighbour Is Not Always Collateral: What the Erase-Preserve Trade-off in Text-to-Image Concept Erasure Establishes, Why Overlap Bounds, Recovery Probes and Precision Methods Fix the Erased Concept Differently, and the Matched Evaluation That Would Separate Forced Loss From Chosen Loss",
-    "url": "https://research.pranaymahendrakar.com/p/a-lost-neighbour-is-not-always-collateral"
-   },
-   {
-    "date": "2026-11-28",
-    "doi": "https://doi.org/10.5281/zenodo.24613039",
-    "title": "An Equivalent Schema Is Not an Equivalent Task: What Tool-Schema Sensitivity Measures in Language-Model Agents, Why Invariance Training and Interface Adaptation Prescribe Opposite Fixes for the Same Variance, and the Decomposition That Would Assign It",
-    "url": "https://research.pranaymahendrakar.com/p/an-equivalent-schema-is-not-an-equivalent-task"
    }
   ]
  }
