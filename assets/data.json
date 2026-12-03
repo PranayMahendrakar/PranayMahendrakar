@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-01",
-  "github": "2026-12-01",
-  "leetcode": "2026-12-01",
-  "packages": "2026-12-01",
-  "podcast": "2026-12-01",
-  "research": "2026-12-01"
+  "blog": "2026-12-03",
+  "github": "2026-12-03",
+  "leetcode": "2026-12-03",
+  "packages": "2026-12-03",
+  "podcast": "2026-12-03",
+  "research": "2026-12-03"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-02",
+    "title": "Hot take: the best part of an open sovereign AI model is the alignment training it does not have",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-the-best-part-of-an-open-sovereign-ai-model-is-the-alignment-"
+   },
    {
     "date": "2026-12-01",
     "title": "Hot take: \"10 gigawatts secured\" is a procurement headline, not capacity you can build on",
@@ -28,11 +33,6 @@
     "date": "2026-11-28",
     "title": "Hot take: a delayed EU AI Act deadline is not a delayed risk, it is free time to build your evidence trail",
     "url": "https://pranaymahendrakar.com/blog/hot-take-a-delayed-eu-ai-act-deadline-is-not-a-delayed-risk-it-is-free"
-   },
-   {
-    "date": "2026-11-27",
-    "title": "Hot take: the UK's AI cyber warning is really a patching and architecture problem",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-the-uks-ai-cyber-warning-is-really-a-patching-and-architectur"
    }
   ]
  },
@@ -552,8 +552,8 @@
     0,
     1,
     0,
-    null,
-    null,
+    0,
+    0,
     null,
     null
    ]
@@ -561,9 +561,9 @@
   "with_language": 1315
  },
  "leetcode": {
-  "easy": 840,
+  "easy": 839,
   "hard": 786,
-  "medium": 1662,
+  "medium": 1663,
   "solved": 3288
  },
  "packages": {
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 187,
+  "count": 189,
   "latest": [
+   {
+    "date": "2026-12-02",
+    "doi": "https://doi.org/10.5281/zenodo.24751055",
+    "title": "A Ceiling Is Not a Cliff: What Scaling Laws for Reward Optimisation Measure, Why the Information Limit on Peak Gain and the Decline Past the Peak Have Different Causes, and the Top-Tail Calibration Test That Would Say Which One Binds",
+    "url": "https://research.pranaymahendrakar.com/p/a-ceiling-is-not-a-cliff-what-scaling-laws-for-reward"
+   },
+   {
+    "date": "2026-12-02",
+    "doi": "https://doi.org/10.5281/zenodo.24734184",
+    "title": "An Explained Transition Is Not a Verified Action: What an Inverse-Dynamics Consistency Reward Checks in a VLM Agent, Why a One-Step Backward Model Sees Less of the World Than a Forward One, and the Controls That Would Credit a Gain to Retrospection",
+    "url": "https://research.pranaymahendrakar.com/p/an-explained-transition-is-not-a-verified-action"
+   },
    {
     "date": "2026-12-01",
     "doi": "https://doi.org/10.5281/zenodo.24719374",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24685642",
     "title": "A Validated Judge Is Not a Valid Test: Why Human-LLM Agreement Does Not Bound the False-Positive Rate of Comparisons Run on Judge Scores, What Prediction-Powered Corrections Buy at the Sample Sizes Evaluations Use, and the Reporting That Would Price What Remains",
     "url": "https://research.pranaymahendrakar.com/p/a-validated-judge-is-not-a-valid-test"
-   },
-   {
-    "date": "2026-11-30",
-    "doi": "https://doi.org/10.5281/zenodo.24665342",
-    "title": "A Reworded Question Is Not a Repaired Model: What a Gain Under Prompt Perturbation Shows About Bias and Hallucination, Why the Paraphrase-Robustness Literature Records the Opposite Sign, and the Reference-Free Design That Would Separate Mitigation From Prompt Variance",
-    "url": "https://research.pranaymahendrakar.com/p/a-reworded-question-is-not-a-repaired-model"
-   },
-   {
-    "date": "2026-11-29",
-    "doi": "https://doi.org/10.5281/zenodo.24654064",
-    "title": "A Permitted Solution Is Not a Reached One: What Function-Preserving Walks Through Weight Space Show About Representational Convergence, Why Seed Studies and Null-Space Studies Disagree About What Scale Does to the Solution Space, and the Controls That Would Separate What a Task Allows From What Training Selects",
-    "url": "https://research.pranaymahendrakar.com/p/a-permitted-solution-is-not-a-reached-one"
    }
   ]
  }
