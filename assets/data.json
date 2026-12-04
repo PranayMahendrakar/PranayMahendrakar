@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-03",
-  "github": "2026-12-03",
-  "leetcode": "2026-12-03",
-  "packages": "2026-12-03",
-  "podcast": "2026-12-03",
-  "research": "2026-12-03"
+  "blog": "2026-12-04",
+  "github": "2026-12-04",
+  "leetcode": "2026-12-04",
+  "packages": "2026-12-04",
+  "podcast": "2026-12-04",
+  "research": "2026-12-04"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-04",
+    "title": "Hot take: an open 218B model that fits on two GPUs matters more than its benchmark score",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-an-open-218b-model-that-fits-on-two-gpus-matters-more-than-it"
+   },
    {
     "date": "2026-12-02",
     "title": "Hot take: the best part of an open sovereign AI model is the alignment training it does not have",
@@ -28,11 +33,6 @@
     "date": "2026-11-29",
     "title": "Hot take: llama.cpp hitting 1.0 matters more for local AI than most model launches this month",
     "url": "https://pranaymahendrakar.com/blog/hot-take-llamacpp-hitting-10-matters-more-for-local-ai-than-most-model"
-   },
-   {
-    "date": "2026-11-28",
-    "title": "Hot take: a delayed EU AI Act deadline is not a delayed risk, it is free time to build your evidence trail",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-a-delayed-eu-ai-act-deadline-is-not-a-delayed-risk-it-is-free"
    }
   ]
  },
@@ -554,7 +554,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null
    ]
   ],
@@ -594,8 +594,26 @@
   ]
  },
  "research": {
-  "count": 189,
+  "count": 192,
   "latest": [
+   {
+    "date": "2026-12-04",
+    "doi": "https://doi.org/10.5281/zenodo.24803408",
+    "title": "A Persuasive Message Is Not an Informative One: What Correction and Preservation Rates Certify About Communication Between Language-Model Agents, Why Richer Messages Move the Receiver's Threshold More Than Its Discrimination, and the Matched-Confidence Test That Would Credit a Channel With Information",
+    "url": "https://research.pranaymahendrakar.com/p/a-persuasive-message-is-not-an-informative-one"
+   },
+   {
+    "date": "2026-12-03",
+    "doi": "https://doi.org/10.5281/zenodo.24784874",
+    "title": "A Gain Over Diagonal Attention Is Not a New Primitive: What Edge-Conditioned Cross-Head Transport Adds to Graph Networks, Why the Published Gains Sit in Four Order-Dependent Tasks and Behind Weaker Backbones, and the Matched Comparisons That Would Credit Matrix-Valued Transport",
+    "url": "https://research.pranaymahendrakar.com/p/a-gain-over-diagonal-attention-is-not-a-new-primitive"
+   },
+   {
+    "date": "2026-12-03",
+    "doi": "https://doi.org/10.5281/zenodo.24765582",
+    "title": "A Deeper World Is Not a Fictional One: What Rule-Generated Training Environments Show About Search-Agent Transfer, Why the Fiction-Versus-Real Contrast Is Also a Hop-Depth Contrast, and the Matched Ablations That Would Credit Hop Count",
+    "url": "https://research.pranaymahendrakar.com/p/a-deeper-world-is-not-a-fictional-one"
+   },
    {
     "date": "2026-12-02",
     "doi": "https://doi.org/10.5281/zenodo.24751055",
@@ -607,24 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24734184",
     "title": "An Explained Transition Is Not a Verified Action: What an Inverse-Dynamics Consistency Reward Checks in a VLM Agent, Why a One-Step Backward Model Sees Less of the World Than a Forward One, and the Controls That Would Credit a Gain to Retrospection",
     "url": "https://research.pranaymahendrakar.com/p/an-explained-transition-is-not-a-verified-action"
-   },
-   {
-    "date": "2026-12-01",
-    "doi": "https://doi.org/10.5281/zenodo.24719374",
-    "title": "A Shorter Path Is Not a Higher Ceiling: What a Skill Bank That Halves an Agent's Coding Time but Barely Moves Its Pass Rate Shows, Why Curated and Self-Distilled Skills Disagree About Success, and the Specificity and Budget Controls That Would Separate Transfer From Leakage",
-    "url": "https://research.pranaymahendrakar.com/p/a-shorter-path-is-not-a-higher-ceiling"
-   },
-   {
-    "date": "2026-12-01",
-    "doi": "https://doi.org/10.5281/zenodo.24701397",
-    "title": "A Gate Is Not a Detector: What the Choice Between Mandatory Checks and a Weighted Risk Score Decides About an LLM Agent's Authority, Why Optimal Monitor Fusion Is Compensatory, and the Coverage, Correlation and Review Capacity No Decision Rule Supplies",
-    "url": "https://research.pranaymahendrakar.com/p/a-gate-is-not-a-detector-what-the-choice-between-mandatory"
-   },
-   {
-    "date": "2026-11-30",
-    "doi": "https://doi.org/10.5281/zenodo.24685642",
-    "title": "A Validated Judge Is Not a Valid Test: Why Human-LLM Agreement Does Not Bound the False-Positive Rate of Comparisons Run on Judge Scores, What Prediction-Powered Corrections Buy at the Sample Sizes Evaluations Use, and the Reporting That Would Price What Remains",
-    "url": "https://research.pranaymahendrakar.com/p/a-validated-judge-is-not-a-valid-test"
    }
   ]
  }
