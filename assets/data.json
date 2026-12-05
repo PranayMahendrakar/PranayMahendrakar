@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-04",
-  "github": "2026-12-04",
-  "leetcode": "2026-12-04",
-  "packages": "2026-12-04",
-  "podcast": "2026-12-04",
-  "research": "2026-12-04"
+  "blog": "2026-12-05",
+  "github": "2026-12-05",
+  "leetcode": "2026-12-05",
+  "packages": "2026-12-05",
+  "podcast": "2026-12-05",
+  "research": "2026-12-05"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-05",
+    "title": "Hot take: \"slopaganda\" is Oxford's word of the year, and detection alone will not fix it",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-slopaganda-is-oxfords-word-of-the-year-and-detection-alone-wi"
+   },
    {
     "date": "2026-12-04",
     "title": "Hot take: an open 218B model that fits on two GPUs matters more than its benchmark score",
@@ -28,11 +33,6 @@
     "date": "2026-11-30",
     "title": "Hot take: the 2 December AI watermarking deadline is an engineering problem, not a legal one",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-2-december-ai-watermarking-deadline-is-an-engineering-pro"
-   },
-   {
-    "date": "2026-11-29",
-    "title": "Hot take: llama.cpp hitting 1.0 matters more for local AI than most model launches this month",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-llamacpp-hitting-10-matters-more-for-local-ai-than-most-model"
    }
   ]
  },
@@ -555,7 +555,7 @@
     0,
     0,
     0,
-    null
+    0
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 192,
+  "count": 194,
   "latest": [
+   {
+    "date": "2026-12-05",
+    "doi": "https://doi.org/10.5281/zenodo.24849473",
+    "title": "A Correct Ranking Is Not a Safe Reward: What Optimising a Learned Visual Reward Amplifies in a Robot Policy, Why the Answer Turns on Score Levels Under the Current Policy Rather Than on Any Ranking Metric, and the Policy-Indexed Audit That Would Catch a Growing Near-Miss",
+    "url": "https://research.pranaymahendrakar.com/p/a-correct-ranking-is-not-a-safe-reward"
+   },
+   {
+    "date": "2026-12-04",
+    "doi": "https://doi.org/10.5281/zenodo.24839909",
+    "title": "A Redundant Input Is Not a Neglected One: When Biological Reasoning Models Use Their Foundation-Model Inputs, Why the Published Six-Model Split Tracks What the Training Prompts Made Necessary, and the Dropout-Controlled Test That Would Tell Redundancy From Neglect",
+    "url": "https://research.pranaymahendrakar.com/p/a-redundant-input-is-not-a-neglected-one"
+   },
    {
     "date": "2026-12-04",
     "doi": "https://doi.org/10.5281/zenodo.24803408",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24765582",
     "title": "A Deeper World Is Not a Fictional One: What Rule-Generated Training Environments Show About Search-Agent Transfer, Why the Fiction-Versus-Real Contrast Is Also a Hop-Depth Contrast, and the Matched Ablations That Would Credit Hop Count",
     "url": "https://research.pranaymahendrakar.com/p/a-deeper-world-is-not-a-fictional-one"
-   },
-   {
-    "date": "2026-12-02",
-    "doi": "https://doi.org/10.5281/zenodo.24751055",
-    "title": "A Ceiling Is Not a Cliff: What Scaling Laws for Reward Optimisation Measure, Why the Information Limit on Peak Gain and the Decline Past the Peak Have Different Causes, and the Top-Tail Calibration Test That Would Say Which One Binds",
-    "url": "https://research.pranaymahendrakar.com/p/a-ceiling-is-not-a-cliff-what-scaling-laws-for-reward"
-   },
-   {
-    "date": "2026-12-02",
-    "doi": "https://doi.org/10.5281/zenodo.24734184",
-    "title": "An Explained Transition Is Not a Verified Action: What an Inverse-Dynamics Consistency Reward Checks in a VLM Agent, Why a One-Step Backward Model Sees Less of the World Than a Forward One, and the Controls That Would Credit a Gain to Retrospection",
-    "url": "https://research.pranaymahendrakar.com/p/an-explained-transition-is-not-a-verified-action"
    }
   ]
  }
