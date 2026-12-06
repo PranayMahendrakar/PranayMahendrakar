@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 194 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 196 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 9,342 (on GitHub in the last 12 months)"></picture></a>
@@ -38,24 +38,24 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->194<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->196<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Stored Lesson Is Not a Standing Instruction](https://research.pranaymahendrakar.com/p/a-stored-lesson-is-not-a-standing-instruction) &mdash; [DOI](https://doi.org/10.5281/zenodo.24878436) <sub>2026-12-06</sub>
+- [A Message Effect Is Not a Communication Effect](https://research.pranaymahendrakar.com/p/a-message-effect-is-not-a-communication-effect) &mdash; [DOI](https://doi.org/10.5281/zenodo.24865431) <sub>2026-12-05</sub>
 - [A Correct Ranking Is Not a Safe Reward](https://research.pranaymahendrakar.com/p/a-correct-ranking-is-not-a-safe-reward) &mdash; [DOI](https://doi.org/10.5281/zenodo.24849473) <sub>2026-12-05</sub>
 - [A Redundant Input Is Not a Neglected One](https://research.pranaymahendrakar.com/p/a-redundant-input-is-not-a-neglected-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.24839909) <sub>2026-12-04</sub>
 - [A Persuasive Message Is Not an Informative One](https://research.pranaymahendrakar.com/p/a-persuasive-message-is-not-an-informative-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.24803408) <sub>2026-12-04</sub>
-- [A Gain Over Diagonal Attention Is Not a New Primitive](https://research.pranaymahendrakar.com/p/a-gain-over-diagonal-attention-is-not-a-new-primitive) &mdash; [DOI](https://doi.org/10.5281/zenodo.24784874) <sub>2026-12-03</sub>
-- [A Deeper World Is Not a Fictional One](https://research.pranaymahendrakar.com/p/a-deeper-world-is-not-a-fictional-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.24765582) <sub>2026-12-03</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
 
 <!-- POSTS:START -->
+- [Hot take: the EU's nudifier ban is a product-design rule before it is a legal one](https://pranaymahendrakar.com/blog/hot-take-the-eus-nudifier-ban-is-a-product-design-rule-before-it-is-a-) <sub>2026-12-06</sub>
 - [Hot take: "slopaganda" is Oxford's word of the year, and detection alone will not fix it](https://pranaymahendrakar.com/blog/hot-take-slopaganda-is-oxfords-word-of-the-year-and-detection-alone-wi) <sub>2026-12-05</sub>
 - [Hot take: an open 218B model that fits on two GPUs matters more than its benchmark score](https://pranaymahendrakar.com/blog/hot-take-an-open-218b-model-that-fits-on-two-gpus-matters-more-than-it) <sub>2026-12-04</sub>
 - [Hot take: the best part of an open sovereign AI model is the alignment training it does not have](https://pranaymahendrakar.com/blog/hot-take-the-best-part-of-an-open-sovereign-ai-model-is-the-alignment-) <sub>2026-12-02</sub>
 - [Hot take: "10 gigawatts secured" is a procurement headline, not capacity you can build on](https://pranaymahendrakar.com/blog/hot-take-10-gigawatts-secured-is-a-procurement-headline-not-capacity-y) <sub>2026-12-01</sub>
-- [Hot take: the 2 December AI watermarking deadline is an engineering problem, not a legal one](https://pranaymahendrakar.com/blog/hot-take-the-2-december-ai-watermarking-deadline-is-an-engineering-pro) <sub>2026-11-30</sub>
 <!-- POSTS:END -->
 
 More at [pranaymahendrakar.com/blog](https://pranaymahendrakar.com/blog).
