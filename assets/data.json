@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-06",
-  "github": "2026-12-06",
-  "leetcode": "2026-12-06",
-  "packages": "2026-12-06",
-  "podcast": "2026-12-06",
-  "research": "2026-12-06"
+  "blog": "2026-12-07",
+  "github": "2026-12-07",
+  "leetcode": "2026-12-07",
+  "packages": "2026-12-07",
+  "podcast": "2026-12-07",
+  "research": "2026-12-07"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-07",
+    "title": "Hot take: \"3B active parameters\" in Qwen4 is a speed spec, not a sizing guide",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-3b-active-parameters-in-qwen4-is-a-speed-spec-not-a-sizing-gu"
+   },
    {
     "date": "2026-12-06",
     "title": "Hot take: the EU's nudifier ban is a product-design rule before it is a legal one",
@@ -28,16 +33,11 @@
     "date": "2026-12-02",
     "title": "Hot take: the best part of an open sovereign AI model is the alignment training it does not have",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-best-part-of-an-open-sovereign-ai-model-is-the-alignment-"
-   },
-   {
-    "date": "2026-12-01",
-    "title": "Hot take: \"10 gigawatts secured\" is a procurement headline, not capacity you can build on",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-10-gigawatts-secured-is-a-procurement-headline-not-capacity-y"
    }
   ]
  },
  "github": {
-  "contributions": 9342,
+  "contributions": 9253,
   "first_sunday": "2025-12-07",
   "followers": 15,
   "languages": [
@@ -550,7 +550,7 @@
    ],
    [
     0,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 196,
+  "count": 198,
   "latest": [
+   {
+    "date": "2026-12-07",
+    "doi": "https://doi.org/10.5281/zenodo.24909331",
+    "title": "A Small Shift Is Not a Safe Choice: How Much LLM-Judge Design Matters Depends on the Margin of the Conclusion, Why a Judge Reliable on Average Can Reorder Close Systems and Rewrite Its Error Types, and the Margin-Indexed Robustness Report a Judge-Based Claim Needs",
+    "url": "https://research.pranaymahendrakar.com/p/a-small-shift-is-not-a-safe-choice"
+   },
+   {
+    "date": "2026-12-06",
+    "doi": "https://doi.org/10.5281/zenodo.24892988",
+    "title": "A Shrinking Uncertainty Is Not a Consistent One: What Information-Growth Tests Establish About Epistemic Uncertainty in Node Classification, Why Evidential and Ensemble Methods Fail or Pass Them for Reasons the Tests Do Not Isolate, and Which Kind of Growth a Node's Uncertainty Should Answer To",
+    "url": "https://research.pranaymahendrakar.com/p/a-shrinking-uncertainty-is-not-a-consistent-one"
+   },
    {
     "date": "2026-12-06",
     "doi": "https://doi.org/10.5281/zenodo.24878436",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24849473",
     "title": "A Correct Ranking Is Not a Safe Reward: What Optimising a Learned Visual Reward Amplifies in a Robot Policy, Why the Answer Turns on Score Levels Under the Current Policy Rather Than on Any Ranking Metric, and the Policy-Indexed Audit That Would Catch a Growing Near-Miss",
     "url": "https://research.pranaymahendrakar.com/p/a-correct-ranking-is-not-a-safe-reward"
-   },
-   {
-    "date": "2026-12-04",
-    "doi": "https://doi.org/10.5281/zenodo.24839909",
-    "title": "A Redundant Input Is Not a Neglected One: When Biological Reasoning Models Use Their Foundation-Model Inputs, Why the Published Six-Model Split Tracks What the Training Prompts Made Necessary, and the Dropout-Controlled Test That Would Tell Redundancy From Neglect",
-    "url": "https://research.pranaymahendrakar.com/p/a-redundant-input-is-not-a-neglected-one"
-   },
-   {
-    "date": "2026-12-04",
-    "doi": "https://doi.org/10.5281/zenodo.24803408",
-    "title": "A Persuasive Message Is Not an Informative One: What Correction and Preservation Rates Certify About Communication Between Language-Model Agents, Why Richer Messages Move the Receiver's Threshold More Than Its Discrimination, and the Matched-Confidence Test That Would Credit a Channel With Information",
-    "url": "https://research.pranaymahendrakar.com/p/a-persuasive-message-is-not-an-informative-one"
    }
   ]
  }
