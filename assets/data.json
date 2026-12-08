@@ -1,11 +1,11 @@
 {
  "answered": {
-  "blog": "2026-12-07",
-  "github": "2026-12-07",
-  "leetcode": "2026-12-07",
-  "packages": "2026-12-07",
-  "podcast": "2026-12-07",
-  "research": "2026-12-07"
+  "blog": "2026-12-08",
+  "github": "2026-12-08",
+  "leetcode": "2026-12-08",
+  "packages": "2026-12-08",
+  "podcast": "2026-12-08",
+  "research": "2026-12-08"
  },
  "blog": {
   "latest": [
@@ -551,7 +551,7 @@
    [
     0,
     0,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 198,
+  "count": 200,
   "latest": [
+   {
+    "date": "2026-12-08",
+    "doi": "https://doi.org/10.5281/zenodo.24957935",
+    "title": "A Brief Steer Is Not a Lasting State: What Prefix Steering Shows About Where an Activation Intervention Persists, Why One Token Can Hold a Refusal but Not a Persona, and the Replay Test That Would Separate Cached Influence From Committed Tokens",
+    "url": "https://research.pranaymahendrakar.com/p/a-brief-steer-is-not-a-lasting-state"
+   },
+   {
+    "date": "2026-12-07",
+    "doi": "https://doi.org/10.5281/zenodo.24937983",
+    "title": "A Track Gap Is Not a Transfer Gap: What StanceEval 2026's Higher Scores on Unseen Targets Measure, Why the Fixed-Protocol Baselines Do Not Show Them, and the Controls a Cross-Target Comparison Needs Before It Can Speak About Relatedness",
+    "url": "https://research.pranaymahendrakar.com/p/a-track-gap-is-not-a-transfer-gap"
+   },
    {
     "date": "2026-12-07",
     "doi": "https://doi.org/10.5281/zenodo.24909331",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24878436",
     "title": "A Stored Lesson Is Not a Standing Instruction: What the Harm of Always-On Failure Lessons in Language-Model Agents Establishes, Why Evolving-Playbook Results Point the Other Way, and the Controls That Would Separate Misfire From Context Load",
     "url": "https://research.pranaymahendrakar.com/p/a-stored-lesson-is-not-a-standing-instruction"
-   },
-   {
-    "date": "2026-12-05",
-    "doi": "https://doi.org/10.5281/zenodo.24865431",
-    "title": "A Message Effect Is Not a Communication Effect: What Verbal and Numerical Signalling Between Language-Model Agents in Two-Player Games Establishes, Why the Same Channel Lowers Cooperation in One Pairing and Raises It in Another, and the Interventions That Would Credit a Channel With Communication",
-    "url": "https://research.pranaymahendrakar.com/p/a-message-effect-is-not-a-communication-effect"
-   },
-   {
-    "date": "2026-12-05",
-    "doi": "https://doi.org/10.5281/zenodo.24849473",
-    "title": "A Correct Ranking Is Not a Safe Reward: What Optimising a Learned Visual Reward Amplifies in a Robot Policy, Why the Answer Turns on Score Levels Under the Current Policy Rather Than on Any Ranking Metric, and the Policy-Indexed Audit That Would Catch a Growing Near-Miss",
-    "url": "https://research.pranaymahendrakar.com/p/a-correct-ranking-is-not-a-safe-reward"
    }
   ]
  }

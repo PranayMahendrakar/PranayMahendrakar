@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 198 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 200 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 9,253 (on GitHub in the last 12 months)"></picture></a>
@@ -38,14 +38,14 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->198<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->200<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Brief Steer Is Not a Lasting State](https://research.pranaymahendrakar.com/p/a-brief-steer-is-not-a-lasting-state) &mdash; [DOI](https://doi.org/10.5281/zenodo.24957935) <sub>2026-12-08</sub>
+- [A Track Gap Is Not a Transfer Gap](https://research.pranaymahendrakar.com/p/a-track-gap-is-not-a-transfer-gap) &mdash; [DOI](https://doi.org/10.5281/zenodo.24937983) <sub>2026-12-07</sub>
 - [A Small Shift Is Not a Safe Choice](https://research.pranaymahendrakar.com/p/a-small-shift-is-not-a-safe-choice) &mdash; [DOI](https://doi.org/10.5281/zenodo.24909331) <sub>2026-12-07</sub>
 - [A Shrinking Uncertainty Is Not a Consistent One](https://research.pranaymahendrakar.com/p/a-shrinking-uncertainty-is-not-a-consistent-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.24892988) <sub>2026-12-06</sub>
 - [A Stored Lesson Is Not a Standing Instruction](https://research.pranaymahendrakar.com/p/a-stored-lesson-is-not-a-standing-instruction) &mdash; [DOI](https://doi.org/10.5281/zenodo.24878436) <sub>2026-12-06</sub>
-- [A Message Effect Is Not a Communication Effect](https://research.pranaymahendrakar.com/p/a-message-effect-is-not-a-communication-effect) &mdash; [DOI](https://doi.org/10.5281/zenodo.24865431) <sub>2026-12-05</sub>
-- [A Correct Ranking Is Not a Safe Reward](https://research.pranaymahendrakar.com/p/a-correct-ranking-is-not-a-safe-reward) &mdash; [DOI](https://doi.org/10.5281/zenodo.24849473) <sub>2026-12-05</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
