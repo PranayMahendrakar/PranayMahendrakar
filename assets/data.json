@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-08",
-  "github": "2026-12-08",
-  "leetcode": "2026-12-08",
-  "packages": "2026-12-08",
-  "podcast": "2026-12-08",
-  "research": "2026-12-08"
+  "blog": "2026-12-09",
+  "github": "2026-12-09",
+  "leetcode": "2026-12-09",
+  "packages": "2026-12-09",
+  "podcast": "2026-12-09",
+  "research": "2026-12-09"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-09",
+    "title": "Hot take: the real risk in OpenAI's revenue story is every product built on one hosted model",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-the-real-risk-in-openais-revenue-story-is-every-product-built"
+   },
    {
     "date": "2026-12-07",
     "title": "Hot take: \"3B active parameters\" in Qwen4 is a speed spec, not a sizing guide",
@@ -28,11 +33,6 @@
     "date": "2026-12-04",
     "title": "Hot take: an open 218B model that fits on two GPUs matters more than its benchmark score",
     "url": "https://pranaymahendrakar.com/blog/hot-take-an-open-218b-model-that-fits-on-two-gpus-matters-more-than-it"
-   },
-   {
-    "date": "2026-12-02",
-    "title": "Hot take: the best part of an open sovereign AI model is the alignment training it does not have",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-the-best-part-of-an-open-sovereign-ai-model-is-the-alignment-"
    }
   ]
  },
@@ -552,7 +552,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null,
     null,
     null
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 200,
+  "count": 202,
   "latest": [
+   {
+    "date": "2026-12-09",
+    "doi": "https://doi.org/10.5281/zenodo.24989265",
+    "title": "A Noticed Conflict Is Not a Reported One: What Epistemic-Humility Scores for Language-Model Agents Certify, Why the Accuracy-Humility Trade-off Is Read Off the Errors Alone, and the Paired Disclosure Test That Would Separate Humility From Hedging",
+    "url": "https://research.pranaymahendrakar.com/p/a-noticed-conflict-is-not-a-reported-one"
+   },
+   {
+    "date": "2026-12-09",
+    "doi": "https://doi.org/10.5281/zenodo.24989167",
+    "title": "Reconstructed Is Not Read: What Reconstruction, Likelihood and Probe Scores Certify About Learned Context Compression, Why They Part From Use When the Compressor Is Trained on Them, and the Held-Out Audit That Would Settle It",
+    "url": "https://research.pranaymahendrakar.com/p/reconstructed-is-not-read"
+   },
    {
     "date": "2026-12-08",
     "doi": "https://doi.org/10.5281/zenodo.24957935",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24909331",
     "title": "A Small Shift Is Not a Safe Choice: How Much LLM-Judge Design Matters Depends on the Margin of the Conclusion, Why a Judge Reliable on Average Can Reorder Close Systems and Rewrite Its Error Types, and the Margin-Indexed Robustness Report a Judge-Based Claim Needs",
     "url": "https://research.pranaymahendrakar.com/p/a-small-shift-is-not-a-safe-choice"
-   },
-   {
-    "date": "2026-12-06",
-    "doi": "https://doi.org/10.5281/zenodo.24892988",
-    "title": "A Shrinking Uncertainty Is Not a Consistent One: What Information-Growth Tests Establish About Epistemic Uncertainty in Node Classification, Why Evidential and Ensemble Methods Fail or Pass Them for Reasons the Tests Do Not Isolate, and Which Kind of Growth a Node's Uncertainty Should Answer To",
-    "url": "https://research.pranaymahendrakar.com/p/a-shrinking-uncertainty-is-not-a-consistent-one"
-   },
-   {
-    "date": "2026-12-06",
-    "doi": "https://doi.org/10.5281/zenodo.24878436",
-    "title": "A Stored Lesson Is Not a Standing Instruction: What the Harm of Always-On Failure Lessons in Language-Model Agents Establishes, Why Evolving-Playbook Results Point the Other Way, and the Controls That Would Separate Misfire From Context Load",
-    "url": "https://research.pranaymahendrakar.com/p/a-stored-lesson-is-not-a-standing-instruction"
    }
   ]
  }
