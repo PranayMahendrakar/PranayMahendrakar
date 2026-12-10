@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-09",
-  "github": "2026-12-09",
-  "leetcode": "2026-12-09",
-  "packages": "2026-12-09",
-  "podcast": "2026-12-09",
-  "research": "2026-12-09"
+  "blog": "2026-12-10",
+  "github": "2026-12-10",
+  "leetcode": "2026-12-10",
+  "packages": "2026-12-10",
+  "podcast": "2026-12-10",
+  "research": "2026-12-10"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-10",
+    "title": "Hot take: DeepSeek tightening open weights is a reminder that you never owned the model",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-deepseek-tightening-open-weights-is-a-reminder-that-you-never"
+   },
    {
     "date": "2026-12-09",
     "title": "Hot take: the real risk in OpenAI's revenue story is every product built on one hosted model",
@@ -28,11 +33,6 @@
     "date": "2026-12-05",
     "title": "Hot take: \"slopaganda\" is Oxford's word of the year, and detection alone will not fix it",
     "url": "https://pranaymahendrakar.com/blog/hot-take-slopaganda-is-oxfords-word-of-the-year-and-detection-alone-wi"
-   },
-   {
-    "date": "2026-12-04",
-    "title": "Hot take: an open 218B model that fits on two GPUs matters more than its benchmark score",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-an-open-218b-model-that-fits-on-two-gpus-matters-more-than-it"
    }
   ]
  },
@@ -553,7 +553,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null,
     null
    ]
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 202,
+  "count": 204,
   "latest": [
+   {
+    "date": "2026-12-10",
+    "doi": "https://doi.org/10.5281/zenodo.25027490",
+    "title": "An Empty Prompt Is Not a Baseline: What Isolated-Prefix Extraction Rates Certify About Memorisation Under Retrieved Context, Why Published Context Effects Differ by an Order of Magnitude, and the Context-Distribution Audit That Would Separate Attack Surface From Benign Exposure",
+    "url": "https://research.pranaymahendrakar.com/p/an-empty-prompt-is-not-a-baseline"
+   },
+   {
+    "date": "2026-12-09",
+    "doi": "https://doi.org/10.5281/zenodo.25016237",
+    "title": "A Projected Update Is Not a Preserved Model: What the Collaborative-Editing Collapse Shows About Null-Space Guarantees, Why Its Repair Works by Restoring a Pooled Solve Rather Than a Subspace, and the Ablations That Would Credit the Projection",
+    "url": "https://research.pranaymahendrakar.com/p/a-projected-update-is-not-a-preserved-model"
+   },
    {
     "date": "2026-12-09",
     "doi": "https://doi.org/10.5281/zenodo.24989265",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.24957935",
     "title": "A Brief Steer Is Not a Lasting State: What Prefix Steering Shows About Where an Activation Intervention Persists, Why One Token Can Hold a Refusal but Not a Persona, and the Replay Test That Would Separate Cached Influence From Committed Tokens",
     "url": "https://research.pranaymahendrakar.com/p/a-brief-steer-is-not-a-lasting-state"
-   },
-   {
-    "date": "2026-12-07",
-    "doi": "https://doi.org/10.5281/zenodo.24937983",
-    "title": "A Track Gap Is Not a Transfer Gap: What StanceEval 2026's Higher Scores on Unseen Targets Measure, Why the Fixed-Protocol Baselines Do Not Show Them, and the Controls a Cross-Target Comparison Needs Before It Can Speak About Relatedness",
-    "url": "https://research.pranaymahendrakar.com/p/a-track-gap-is-not-a-transfer-gap"
-   },
-   {
-    "date": "2026-12-07",
-    "doi": "https://doi.org/10.5281/zenodo.24909331",
-    "title": "A Small Shift Is Not a Safe Choice: How Much LLM-Judge Design Matters Depends on the Margin of the Conclusion, Why a Judge Reliable on Average Can Reorder Close Systems and Rewrite Its Error Types, and the Margin-Indexed Robustness Report a Judge-Based Claim Needs",
-    "url": "https://research.pranaymahendrakar.com/p/a-small-shift-is-not-a-safe-choice"
    }
   ]
  }
