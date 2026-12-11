@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 204 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 207 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 9,253 (on GitHub in the last 12 months)"></picture></a>
@@ -38,24 +38,24 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->204<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->207<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Followed Premise Is Not a Failed Perception](https://research.pranaymahendrakar.com/p/a-followed-premise-is-not-a-failed-perception) &mdash; [DOI](https://doi.org/10.5281/zenodo.25092189) <sub>2026-12-11</sub>
+- [A Generated Adapter Is Not an Absorbed Document](https://research.pranaymahendrakar.com/p/a-generated-adapter-is-not-an-absorbed-document) &mdash; [DOI](https://doi.org/10.5281/zenodo.25074305) <sub>2026-12-11</sub>
+- [A Closed Thought Is Not a Changed Mind](https://research.pranaymahendrakar.com/p/a-closed-thought-is-not-a-changed-mind) &mdash; [DOI](https://doi.org/10.5281/zenodo.25063555) <sub>2026-12-10</sub>
 - [An Empty Prompt Is Not a Baseline](https://research.pranaymahendrakar.com/p/an-empty-prompt-is-not-a-baseline) &mdash; [DOI](https://doi.org/10.5281/zenodo.25027490) <sub>2026-12-10</sub>
 - [A Projected Update Is Not a Preserved Model](https://research.pranaymahendrakar.com/p/a-projected-update-is-not-a-preserved-model) &mdash; [DOI](https://doi.org/10.5281/zenodo.25016237) <sub>2026-12-09</sub>
-- [A Noticed Conflict Is Not a Reported One](https://research.pranaymahendrakar.com/p/a-noticed-conflict-is-not-a-reported-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.24989265) <sub>2026-12-09</sub>
-- [Reconstructed Is Not Read](https://research.pranaymahendrakar.com/p/reconstructed-is-not-read) &mdash; [DOI](https://doi.org/10.5281/zenodo.24989167) <sub>2026-12-09</sub>
-- [A Brief Steer Is Not a Lasting State](https://research.pranaymahendrakar.com/p/a-brief-steer-is-not-a-lasting-state) &mdash; [DOI](https://doi.org/10.5281/zenodo.24957935) <sub>2026-12-08</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
 
 <!-- POSTS:START -->
+- [Hot take: portable AI context is only real if you own, version and test it first](https://pranaymahendrakar.com/blog/hot-take-portable-ai-context-is-only-real-if-you-own-version-and-test-) <sub>2026-12-11</sub>
 - [Hot take: DeepSeek tightening open weights is a reminder that you never owned the model](https://pranaymahendrakar.com/blog/hot-take-deepseek-tightening-open-weights-is-a-reminder-that-you-never) <sub>2026-12-10</sub>
 - [Hot take: the real risk in OpenAI's revenue story is every product built on one hosted model](https://pranaymahendrakar.com/blog/hot-take-the-real-risk-in-openais-revenue-story-is-every-product-built) <sub>2026-12-09</sub>
 - [Hot take: "3B active parameters" in Qwen4 is a speed spec, not a sizing guide](https://pranaymahendrakar.com/blog/hot-take-3b-active-parameters-in-qwen4-is-a-speed-spec-not-a-sizing-gu) <sub>2026-12-07</sub>
 - [Hot take: the EU's nudifier ban is a product-design rule before it is a legal one](https://pranaymahendrakar.com/blog/hot-take-the-eus-nudifier-ban-is-a-product-design-rule-before-it-is-a-) <sub>2026-12-06</sub>
-- [Hot take: "slopaganda" is Oxford's word of the year, and detection alone will not fix it](https://pranaymahendrakar.com/blog/hot-take-slopaganda-is-oxfords-word-of-the-year-and-detection-alone-wi) <sub>2026-12-05</sub>
 <!-- POSTS:END -->
 
 More at [pranaymahendrakar.com/blog](https://pranaymahendrakar.com/blog).

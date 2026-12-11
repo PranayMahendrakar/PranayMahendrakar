@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-10",
-  "github": "2026-12-10",
-  "leetcode": "2026-12-10",
-  "packages": "2026-12-10",
-  "podcast": "2026-12-10",
-  "research": "2026-12-10"
+  "blog": "2026-12-11",
+  "github": "2026-12-11",
+  "leetcode": "2026-12-11",
+  "packages": "2026-12-11",
+  "podcast": "2026-12-11",
+  "research": "2026-12-11"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-11",
+    "title": "Hot take: portable AI context is only real if you own, version and test it first",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-portable-ai-context-is-only-real-if-you-own-version-and-test-"
+   },
    {
     "date": "2026-12-10",
     "title": "Hot take: DeepSeek tightening open weights is a reminder that you never owned the model",
@@ -28,11 +33,6 @@
     "date": "2026-12-06",
     "title": "Hot take: the EU's nudifier ban is a product-design rule before it is a legal one",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-eus-nudifier-ban-is-a-product-design-rule-before-it-is-a-"
-   },
-   {
-    "date": "2026-12-05",
-    "title": "Hot take: \"slopaganda\" is Oxford's word of the year, and detection alone will not fix it",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-slopaganda-is-oxfords-word-of-the-year-and-detection-alone-wi"
    }
   ]
  },
@@ -554,7 +554,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null
    ]
   ],
@@ -594,8 +594,26 @@
   ]
  },
  "research": {
-  "count": 204,
+  "count": 207,
   "latest": [
+   {
+    "date": "2026-12-11",
+    "doi": "https://doi.org/10.5281/zenodo.25092189",
+    "title": "A Followed Premise Is Not a Failed Perception: What Premise-Induced Visual Fixation Shows About Reasoning and Object Hallucination in Vision-Language Models, Why Thinking Leaves Existence Checks Intact While Lowering Premise Rejection, and the Controls That Would Locate the Harm",
+    "url": "https://research.pranaymahendrakar.com/p/a-followed-premise-is-not-a-failed-perception"
+   },
+   {
+    "date": "2026-12-11",
+    "doi": "https://doi.org/10.5281/zenodo.25074305",
+    "title": "A Generated Adapter Is Not an Absorbed Document: What Conflict and Composition Tests of Context-to-LoRA Hypernetworks Establish, Why the Same Route Is Reported Both to Reason Over Internalised Text and to Fail at Two Hops, and the Controls That Would Locate the Boundary",
+    "url": "https://research.pranaymahendrakar.com/p/a-generated-adapter-is-not-an-absorbed-document"
+   },
+   {
+    "date": "2026-12-10",
+    "doi": "https://doi.org/10.5281/zenodo.25063555",
+    "title": "A Closed Thought Is Not a Changed Mind: What the Finding That a New User Turn Redirects Reasoning Models Where Inline Tokens Fail Establishes, Why Ending the Thinking Block Under a Binding Token Budget Predicts Much of It, and the Factorial That Would Separate Closure, Role, Content and Budget",
+    "url": "https://research.pranaymahendrakar.com/p/a-closed-thought-is-not-a-changed-mind"
+   },
    {
     "date": "2026-12-10",
     "doi": "https://doi.org/10.5281/zenodo.25027490",
@@ -607,24 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25016237",
     "title": "A Projected Update Is Not a Preserved Model: What the Collaborative-Editing Collapse Shows About Null-Space Guarantees, Why Its Repair Works by Restoring a Pooled Solve Rather Than a Subspace, and the Ablations That Would Credit the Projection",
     "url": "https://research.pranaymahendrakar.com/p/a-projected-update-is-not-a-preserved-model"
-   },
-   {
-    "date": "2026-12-09",
-    "doi": "https://doi.org/10.5281/zenodo.24989265",
-    "title": "A Noticed Conflict Is Not a Reported One: What Epistemic-Humility Scores for Language-Model Agents Certify, Why the Accuracy-Humility Trade-off Is Read Off the Errors Alone, and the Paired Disclosure Test That Would Separate Humility From Hedging",
-    "url": "https://research.pranaymahendrakar.com/p/a-noticed-conflict-is-not-a-reported-one"
-   },
-   {
-    "date": "2026-12-09",
-    "doi": "https://doi.org/10.5281/zenodo.24989167",
-    "title": "Reconstructed Is Not Read: What Reconstruction, Likelihood and Probe Scores Certify About Learned Context Compression, Why They Part From Use When the Compressor Is Trained on Them, and the Held-Out Audit That Would Settle It",
-    "url": "https://research.pranaymahendrakar.com/p/reconstructed-is-not-read"
-   },
-   {
-    "date": "2026-12-08",
-    "doi": "https://doi.org/10.5281/zenodo.24957935",
-    "title": "A Brief Steer Is Not a Lasting State: What Prefix Steering Shows About Where an Activation Intervention Persists, Why One Token Can Hold a Refusal but Not a Persona, and the Replay Test That Would Separate Cached Influence From Committed Tokens",
-    "url": "https://research.pranaymahendrakar.com/p/a-brief-steer-is-not-a-lasting-state"
    }
   ]
  }
