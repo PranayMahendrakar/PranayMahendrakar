@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-11",
-  "github": "2026-12-11",
-  "leetcode": "2026-12-11",
-  "packages": "2026-12-11",
-  "podcast": "2026-12-11",
-  "research": "2026-12-11"
+  "blog": "2026-12-12",
+  "github": "2026-12-12",
+  "leetcode": "2026-12-12",
+  "packages": "2026-12-12",
+  "podcast": "2026-12-12",
+  "research": "2026-12-12"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-12",
+    "title": "Hot take: Siri's 20-a-day AI cap shows why metered intelligence is a product risk",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-siris-20-a-day-ai-cap-shows-why-metered-intelligence-is-a-pro"
+   },
    {
     "date": "2026-12-11",
     "title": "Hot take: portable AI context is only real if you own, version and test it first",
@@ -28,18 +33,13 @@
     "date": "2026-12-07",
     "title": "Hot take: \"3B active parameters\" in Qwen4 is a speed spec, not a sizing guide",
     "url": "https://pranaymahendrakar.com/blog/hot-take-3b-active-parameters-in-qwen4-is-a-speed-spec-not-a-sizing-gu"
-   },
-   {
-    "date": "2026-12-06",
-    "title": "Hot take: the EU's nudifier ban is a product-design rule before it is a legal one",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-the-eus-nudifier-ban-is-a-product-design-rule-before-it-is-a-"
    }
   ]
  },
  "github": {
   "contributions": 9253,
   "first_sunday": "2025-12-07",
-  "followers": 15,
+  "followers": 16,
   "languages": [
    {
     "color": "#3572A5",
@@ -555,7 +555,7 @@
     0,
     0,
     0,
-    null
+    0
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 207,
+  "count": 209,
   "latest": [
+   {
+    "date": "2026-12-12",
+    "doi": "https://doi.org/10.5281/zenodo.25125690",
+    "title": "A Remembered Proposal Is Not a Granted Permission: What the Finding That Memory Strength Does Not Buy Grounding Awareness Establishes, Why Its Failures Split Across Record, Reading and Rule, and the Graded Acceptance Test a Personal Agent Needs",
+    "url": "https://research.pranaymahendrakar.com/p/a-remembered-proposal-is-not-a-granted-permission"
+   },
+   {
+    "date": "2026-12-12",
+    "doi": "https://doi.org/10.5281/zenodo.25108402",
+    "title": "A Reachable Test Set Is Not a Held-Out One: What the Correlation Between Leakage and Performance in Data-Science Agents Measures, Which Methodological Failures Each Score Can See, and the Seals an Outcome Evaluation Needs Before It Can Certify a Pipeline",
+    "url": "https://research.pranaymahendrakar.com/p/a-reachable-test-set-is-not-a-held-out-one"
+   },
    {
     "date": "2026-12-11",
     "doi": "https://doi.org/10.5281/zenodo.25092189",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25063555",
     "title": "A Closed Thought Is Not a Changed Mind: What the Finding That a New User Turn Redirects Reasoning Models Where Inline Tokens Fail Establishes, Why Ending the Thinking Block Under a Binding Token Budget Predicts Much of It, and the Factorial That Would Separate Closure, Role, Content and Budget",
     "url": "https://research.pranaymahendrakar.com/p/a-closed-thought-is-not-a-changed-mind"
-   },
-   {
-    "date": "2026-12-10",
-    "doi": "https://doi.org/10.5281/zenodo.25027490",
-    "title": "An Empty Prompt Is Not a Baseline: What Isolated-Prefix Extraction Rates Certify About Memorisation Under Retrieved Context, Why Published Context Effects Differ by an Order of Magnitude, and the Context-Distribution Audit That Would Separate Attack Surface From Benign Exposure",
-    "url": "https://research.pranaymahendrakar.com/p/an-empty-prompt-is-not-a-baseline"
-   },
-   {
-    "date": "2026-12-09",
-    "doi": "https://doi.org/10.5281/zenodo.25016237",
-    "title": "A Projected Update Is Not a Preserved Model: What the Collaborative-Editing Collapse Shows About Null-Space Guarantees, Why Its Repair Works by Restoring a Pooled Solve Rather Than a Subspace, and the Ablations That Would Credit the Projection",
-    "url": "https://research.pranaymahendrakar.com/p/a-projected-update-is-not-a-preserved-model"
    }
   ]
  }
