@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-12",
-  "github": "2026-12-12",
-  "leetcode": "2026-12-12",
-  "packages": "2026-12-12",
-  "podcast": "2026-12-12",
-  "research": "2026-12-12"
+  "blog": "2026-12-13",
+  "github": "2026-12-13",
+  "leetcode": "2026-12-13",
+  "packages": "2026-12-13",
+  "podcast": "2026-12-13",
+  "research": "2026-12-13"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-13",
+    "title": "Hot take: MedGemma 2 matters because the clinic is where cloud AI breaks first",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-medgemma-2-matters-because-the-clinic-is-where-cloud-ai-break"
+   },
    {
     "date": "2026-12-12",
     "title": "Hot take: Siri's 20-a-day AI cap shows why metered intelligence is a product risk",
@@ -28,17 +33,12 @@
     "date": "2026-12-09",
     "title": "Hot take: the real risk in OpenAI's revenue story is every product built on one hosted model",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-real-risk-in-openais-revenue-story-is-every-product-built"
-   },
-   {
-    "date": "2026-12-07",
-    "title": "Hot take: \"3B active parameters\" in Qwen4 is a speed spec, not a sizing guide",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-3b-active-parameters-in-qwen4-is-a-speed-spec-not-a-sizing-gu"
    }
   ]
  },
  "github": {
   "contributions": 9253,
-  "first_sunday": "2025-12-07",
+  "first_sunday": "2025-12-14",
   "followers": 16,
   "languages": [
    {
@@ -80,15 +80,6 @@
   "repos": 1382,
   "stars": 85,
   "weeks": [
-   [
-    13,
-    14,
-    13,
-    14,
-    10,
-    13,
-    13
-   ],
    [
     14,
     18,
@@ -556,6 +547,15 @@
     0,
     0,
     0
+   ],
+   [
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,14 @@
   ]
  },
  "research": {
-  "count": 209,
+  "count": 210,
   "latest": [
+   {
+    "date": "2026-12-13",
+    "doi": "https://doi.org/10.5281/zenodo.25139441",
+    "title": "A Matched Average Is Not a Redundant Pathway: What the Finding That Robot Actions Need Not Wait for Their Own Reasoning Establishes, Why Its Benchmarks Cannot Show the Test-Time Pathway Idle, and the Controls That Would Separate Representation, Computation and Interface",
+    "url": "https://research.pranaymahendrakar.com/p/a-matched-average-is-not-a-redundant-pathway"
+   },
    {
     "date": "2026-12-12",
     "doi": "https://doi.org/10.5281/zenodo.25125690",
@@ -619,12 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25074305",
     "title": "A Generated Adapter Is Not an Absorbed Document: What Conflict and Composition Tests of Context-to-LoRA Hypernetworks Establish, Why the Same Route Is Reported Both to Reason Over Internalised Text and to Fail at Two Hops, and the Controls That Would Locate the Boundary",
     "url": "https://research.pranaymahendrakar.com/p/a-generated-adapter-is-not-an-absorbed-document"
-   },
-   {
-    "date": "2026-12-10",
-    "doi": "https://doi.org/10.5281/zenodo.25063555",
-    "title": "A Closed Thought Is Not a Changed Mind: What the Finding That a New User Turn Redirects Reasoning Models Where Inline Tokens Fail Establishes, Why Ending the Thinking Block Under a Binding Token Budget Predicts Much of It, and the Factorial That Would Separate Closure, Role, Content and Budget",
-    "url": "https://research.pranaymahendrakar.com/p/a-closed-thought-is-not-a-changed-mind"
    }
   ]
  }
