@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-13",
-  "github": "2026-12-13",
-  "leetcode": "2026-12-13",
-  "packages": "2026-12-13",
-  "podcast": "2026-12-13",
-  "research": "2026-12-13"
+  "blog": "2026-12-14",
+  "github": "2026-12-14",
+  "leetcode": "2026-12-14",
+  "packages": "2026-12-14",
+  "podcast": "2026-12-14",
+  "research": "2026-12-14"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-14",
+    "title": "Hot take: the Second Circuit just made your training data pipeline a legal artifact",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-the-second-circuit-just-made-your-training-data-pipeline-a-le"
+   },
    {
     "date": "2026-12-13",
     "title": "Hot take: MedGemma 2 matters because the clinic is where cloud AI breaks first",
@@ -28,16 +33,11 @@
     "date": "2026-12-10",
     "title": "Hot take: DeepSeek tightening open weights is a reminder that you never owned the model",
     "url": "https://pranaymahendrakar.com/blog/hot-take-deepseek-tightening-open-weights-is-a-reminder-that-you-never"
-   },
-   {
-    "date": "2026-12-09",
-    "title": "Hot take: the real risk in OpenAI's revenue story is every product built on one hosted model",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-the-real-risk-in-openais-revenue-story-is-every-product-built"
    }
   ]
  },
  "github": {
-  "contributions": 9253,
+  "contributions": 9167,
   "first_sunday": "2025-12-14",
   "followers": 16,
   "languages": [
@@ -442,7 +442,7 @@
    ],
    [
     4,
-    423,
+    422,
     19,
     3,
     12,
@@ -550,7 +550,7 @@
    ],
    [
     0,
-    null,
+    5,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 210,
+  "count": 212,
   "latest": [
+   {
+    "date": "2026-12-14",
+    "doi": "https://doi.org/10.5281/zenodo.25169646",
+    "title": "A Sparse Trigger Is Not a Small Update: What Failure-Gated Supervision Shows About Forgetting in Continual Agent Training, Why Its Bound Counts States Where the Evidence Points to Targets, and the Dose-Matched Controls That Would Credit the Gate",
+    "url": "https://research.pranaymahendrakar.com/p/a-sparse-trigger-is-not-a-small-update"
+   },
+   {
+    "date": "2026-12-13",
+    "doi": "https://doi.org/10.5281/zenodo.25160220",
+    "title": "A Compiled Trace Is Not a Learned Algorithm: What the Single-Neuron Chain-of-Thought Theorem Establishes, Why Its Learnability Guarantee Places the Computation in the Supervision, and the Conditions Under Which It Would Explain Trained Reasoners",
+    "url": "https://research.pranaymahendrakar.com/p/a-compiled-trace-is-not-a-learned-algorithm"
+   },
    {
     "date": "2026-12-13",
     "doi": "https://doi.org/10.5281/zenodo.25139441",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25108402",
     "title": "A Reachable Test Set Is Not a Held-Out One: What the Correlation Between Leakage and Performance in Data-Science Agents Measures, Which Methodological Failures Each Score Can See, and the Seals an Outcome Evaluation Needs Before It Can Certify a Pipeline",
     "url": "https://research.pranaymahendrakar.com/p/a-reachable-test-set-is-not-a-held-out-one"
-   },
-   {
-    "date": "2026-12-11",
-    "doi": "https://doi.org/10.5281/zenodo.25092189",
-    "title": "A Followed Premise Is Not a Failed Perception: What Premise-Induced Visual Fixation Shows About Reasoning and Object Hallucination in Vision-Language Models, Why Thinking Leaves Existence Checks Intact While Lowering Premise Rejection, and the Controls That Would Locate the Harm",
-    "url": "https://research.pranaymahendrakar.com/p/a-followed-premise-is-not-a-failed-perception"
-   },
-   {
-    "date": "2026-12-11",
-    "doi": "https://doi.org/10.5281/zenodo.25074305",
-    "title": "A Generated Adapter Is Not an Absorbed Document: What Conflict and Composition Tests of Context-to-LoRA Hypernetworks Establish, Why the Same Route Is Reported Both to Reason Over Internalised Text and to Fail at Two Hops, and the Controls That Would Locate the Boundary",
-    "url": "https://research.pranaymahendrakar.com/p/a-generated-adapter-is-not-an-absorbed-document"
    }
   ]
  }
