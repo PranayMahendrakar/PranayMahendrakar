@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-14",
-  "github": "2026-12-14",
-  "leetcode": "2026-12-14",
-  "packages": "2026-12-14",
-  "podcast": "2026-12-14",
-  "research": "2026-12-14"
+  "blog": "2026-12-15",
+  "github": "2026-12-15",
+  "leetcode": "2026-12-15",
+  "packages": "2026-12-15",
+  "podcast": "2026-12-15",
+  "research": "2026-12-15"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-15",
+    "title": "Hot take: a 27B model that fits in 4 GB changes where your AI is allowed to live",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-a-27b-model-that-fits-in-4-gb-changes-where-your-ai-is-allowe"
+   },
    {
     "date": "2026-12-14",
     "title": "Hot take: the Second Circuit just made your training data pipeline a legal artifact",
@@ -28,11 +33,6 @@
     "date": "2026-12-11",
     "title": "Hot take: portable AI context is only real if you own, version and test it first",
     "url": "https://pranaymahendrakar.com/blog/hot-take-portable-ai-context-is-only-real-if-you-own-version-and-test-"
-   },
-   {
-    "date": "2026-12-10",
-    "title": "Hot take: DeepSeek tightening open weights is a reminder that you never owned the model",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-deepseek-tightening-open-weights-is-a-reminder-that-you-never"
    }
   ]
  },
@@ -551,7 +551,7 @@
    [
     0,
     5,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,14 @@
   ]
  },
  "research": {
-  "count": 212,
+  "count": 213,
   "latest": [
+   {
+    "date": "2026-12-15",
+    "doi": "https://doi.org/10.5281/zenodo.25250476",
+    "title": "A Wrong Answer Is Not a Wrong Trace: What the Finding That Incorrect Trajectories Distil Almost as Well as Correct Ones Establishes, Why Outcome Labels, Student Priors and Unequal Arms Decide How It Reads, and the Controls That Would Separate Behaviour From Knowledge",
+    "url": "https://research.pranaymahendrakar.com/p/a-wrong-answer-is-not-a-wrong-trace"
+   },
    {
     "date": "2026-12-14",
     "doi": "https://doi.org/10.5281/zenodo.25169646",
@@ -619,12 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25125690",
     "title": "A Remembered Proposal Is Not a Granted Permission: What the Finding That Memory Strength Does Not Buy Grounding Awareness Establishes, Why Its Failures Split Across Record, Reading and Rule, and the Graded Acceptance Test a Personal Agent Needs",
     "url": "https://research.pranaymahendrakar.com/p/a-remembered-proposal-is-not-a-granted-permission"
-   },
-   {
-    "date": "2026-12-12",
-    "doi": "https://doi.org/10.5281/zenodo.25108402",
-    "title": "A Reachable Test Set Is Not a Held-Out One: What the Correlation Between Leakage and Performance in Data-Science Agents Measures, Which Methodological Failures Each Score Can See, and the Seals an Outcome Evaluation Needs Before It Can Certify a Pipeline",
-    "url": "https://research.pranaymahendrakar.com/p/a-reachable-test-set-is-not-a-held-out-one"
    }
   ]
  }

@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 212 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 213 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 9,167 (on GitHub in the last 12 months)"></picture></a>
@@ -38,24 +38,24 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->212<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->213<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Wrong Answer Is Not a Wrong Trace](https://research.pranaymahendrakar.com/p/a-wrong-answer-is-not-a-wrong-trace) &mdash; [DOI](https://doi.org/10.5281/zenodo.25250476) <sub>2026-12-15</sub>
 - [A Sparse Trigger Is Not a Small Update](https://research.pranaymahendrakar.com/p/a-sparse-trigger-is-not-a-small-update) &mdash; [DOI](https://doi.org/10.5281/zenodo.25169646) <sub>2026-12-14</sub>
 - [A Compiled Trace Is Not a Learned Algorithm](https://research.pranaymahendrakar.com/p/a-compiled-trace-is-not-a-learned-algorithm) &mdash; [DOI](https://doi.org/10.5281/zenodo.25160220) <sub>2026-12-13</sub>
 - [A Matched Average Is Not a Redundant Pathway](https://research.pranaymahendrakar.com/p/a-matched-average-is-not-a-redundant-pathway) &mdash; [DOI](https://doi.org/10.5281/zenodo.25139441) <sub>2026-12-13</sub>
 - [A Remembered Proposal Is Not a Granted Permission](https://research.pranaymahendrakar.com/p/a-remembered-proposal-is-not-a-granted-permission) &mdash; [DOI](https://doi.org/10.5281/zenodo.25125690) <sub>2026-12-12</sub>
-- [A Reachable Test Set Is Not a Held-Out One](https://research.pranaymahendrakar.com/p/a-reachable-test-set-is-not-a-held-out-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.25108402) <sub>2026-12-12</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
 
 <!-- POSTS:START -->
+- [Hot take: a 27B model that fits in 4 GB changes where your AI is allowed to live](https://pranaymahendrakar.com/blog/hot-take-a-27b-model-that-fits-in-4-gb-changes-where-your-ai-is-allowe) <sub>2026-12-15</sub>
 - [Hot take: the Second Circuit just made your training data pipeline a legal artifact](https://pranaymahendrakar.com/blog/hot-take-the-second-circuit-just-made-your-training-data-pipeline-a-le) <sub>2026-12-14</sub>
 - [Hot take: MedGemma 2 matters because the clinic is where cloud AI breaks first](https://pranaymahendrakar.com/blog/hot-take-medgemma-2-matters-because-the-clinic-is-where-cloud-ai-break) <sub>2026-12-13</sub>
 - [Hot take: Siri's 20-a-day AI cap shows why metered intelligence is a product risk](https://pranaymahendrakar.com/blog/hot-take-siris-20-a-day-ai-cap-shows-why-metered-intelligence-is-a-pro) <sub>2026-12-12</sub>
 - [Hot take: portable AI context is only real if you own, version and test it first](https://pranaymahendrakar.com/blog/hot-take-portable-ai-context-is-only-real-if-you-own-version-and-test-) <sub>2026-12-11</sub>
-- [Hot take: DeepSeek tightening open weights is a reminder that you never owned the model](https://pranaymahendrakar.com/blog/hot-take-deepseek-tightening-open-weights-is-a-reminder-that-you-never) <sub>2026-12-10</sub>
 <!-- POSTS:END -->
 
 More at [pranaymahendrakar.com/blog](https://pranaymahendrakar.com/blog).
