@@ -1,11 +1,11 @@
 {
  "answered": {
-  "blog": "2026-12-15",
-  "github": "2026-12-15",
-  "leetcode": "2026-12-15",
-  "packages": "2026-12-15",
-  "podcast": "2026-12-15",
-  "research": "2026-12-15"
+  "blog": "2026-12-16",
+  "github": "2026-12-16",
+  "leetcode": "2026-12-16",
+  "packages": "2026-12-16",
+  "podcast": "2026-12-16",
+  "research": "2026-12-16"
  },
  "blog": {
   "latest": [
@@ -552,7 +552,7 @@
     0,
     5,
     0,
-    null,
+    0,
     null,
     null,
     null
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 213,
+  "count": 215,
   "latest": [
+   {
+    "date": "2026-12-16",
+    "doi": "https://doi.org/10.5281/zenodo.25263610",
+    "title": "A Confident Prefix Is Not an Observed Reward: What Outcome-Predictive Representations of Agent Trajectories Establish, Why a Small Bias in the Group Mean Does Not Bound the Error in the Update, and the Randomised Continuation That Would Make Early Stopping Unbiased",
+    "url": "https://research.pranaymahendrakar.com/p/a-confident-prefix-is-not-an-observed-reward"
+   },
+   {
+    "date": "2026-12-16",
+    "doi": "https://doi.org/10.5281/zenodo.25259934",
+    "title": "A Briefed Auditor Is Not a Better One: What the Context Sensitivity of Automated Alignment Audits Establishes, Why Construct Cues, Scenario Realism and the Auditor-Target Pair Move an Audit Score Through Different Parties, and the Controls That Would Make an Audit Rate Mean Something",
+    "url": "https://research.pranaymahendrakar.com/p/a-briefed-auditor-is-not-a-better-one"
+   },
    {
     "date": "2026-12-15",
     "doi": "https://doi.org/10.5281/zenodo.25250476",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25160220",
     "title": "A Compiled Trace Is Not a Learned Algorithm: What the Single-Neuron Chain-of-Thought Theorem Establishes, Why Its Learnability Guarantee Places the Computation in the Supervision, and the Conditions Under Which It Would Explain Trained Reasoners",
     "url": "https://research.pranaymahendrakar.com/p/a-compiled-trace-is-not-a-learned-algorithm"
-   },
-   {
-    "date": "2026-12-13",
-    "doi": "https://doi.org/10.5281/zenodo.25139441",
-    "title": "A Matched Average Is Not a Redundant Pathway: What the Finding That Robot Actions Need Not Wait for Their Own Reasoning Establishes, Why Its Benchmarks Cannot Show the Test-Time Pathway Idle, and the Controls That Would Separate Representation, Computation and Interface",
-    "url": "https://research.pranaymahendrakar.com/p/a-matched-average-is-not-a-redundant-pathway"
-   },
-   {
-    "date": "2026-12-12",
-    "doi": "https://doi.org/10.5281/zenodo.25125690",
-    "title": "A Remembered Proposal Is Not a Granted Permission: What the Finding That Memory Strength Does Not Buy Grounding Awareness Establishes, Why Its Failures Split Across Record, Reading and Rule, and the Graded Acceptance Test a Personal Agent Needs",
-    "url": "https://research.pranaymahendrakar.com/p/a-remembered-proposal-is-not-a-granted-permission"
    }
   ]
  }
