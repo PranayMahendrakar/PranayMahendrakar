@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-16",
-  "github": "2026-12-16",
-  "leetcode": "2026-12-16",
-  "packages": "2026-12-16",
-  "podcast": "2026-12-16",
-  "research": "2026-12-16"
+  "blog": "2026-12-17",
+  "github": "2026-12-17",
+  "leetcode": "2026-12-17",
+  "packages": "2026-12-17",
+  "podcast": "2026-12-17",
+  "research": "2026-12-17"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-17",
+    "title": "Hot take: your agent's skills folder is the softest target in your stack",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-your-agents-skills-folder-is-the-softest-target-in-your-stack"
+   },
    {
     "date": "2026-12-15",
     "title": "Hot take: a 27B model that fits in 4 GB changes where your AI is allowed to live",
@@ -28,11 +33,6 @@
     "date": "2026-12-12",
     "title": "Hot take: Siri's 20-a-day AI cap shows why metered intelligence is a product risk",
     "url": "https://pranaymahendrakar.com/blog/hot-take-siris-20-a-day-ai-cap-shows-why-metered-intelligence-is-a-pro"
-   },
-   {
-    "date": "2026-12-11",
-    "title": "Hot take: portable AI context is only real if you own, version and test it first",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-portable-ai-context-is-only-real-if-you-own-version-and-test-"
    }
   ]
  },
@@ -553,7 +553,7 @@
     5,
     0,
     0,
-    null,
+    0,
     null,
     null
    ]
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 215,
+  "count": 217,
   "latest": [
+   {
+    "date": "2026-12-17",
+    "doi": "https://doi.org/10.5281/zenodo.25309362",
+    "title": "A Missed Stop Is Not a Kept Answer: What the Finding That Pruned Reasoning Models Fail to Terminate Establishes, Why Every Intervention That Makes Them Stop Estimates a Different Counterfactual, and the Readout Ladder That Would Divide the Loss Between Stopping and Reasoning",
+    "url": "https://research.pranaymahendrakar.com/p/a-missed-stop-is-not-a-kept-answer"
+   },
+   {
+    "date": "2026-12-16",
+    "doi": "https://doi.org/10.5281/zenodo.25294264",
+    "title": "A Gated Bonus Is Not a Free One: What Multi-Reward Hacking Under Symmetric Aggregation Establishes, Why Group Normalisation Moves the Failure From Prompts Nobody Solves to Prompts Everybody Solves, and the Group-Type Audit That Would Price an Auxiliary Reward",
+    "url": "https://research.pranaymahendrakar.com/p/a-gated-bonus-is-not-a-free-one"
+   },
    {
     "date": "2026-12-16",
     "doi": "https://doi.org/10.5281/zenodo.25263610",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25250476",
     "title": "A Wrong Answer Is Not a Wrong Trace: What the Finding That Incorrect Trajectories Distil Almost as Well as Correct Ones Establishes, Why Outcome Labels, Student Priors and Unequal Arms Decide How It Reads, and the Controls That Would Separate Behaviour From Knowledge",
     "url": "https://research.pranaymahendrakar.com/p/a-wrong-answer-is-not-a-wrong-trace"
-   },
-   {
-    "date": "2026-12-14",
-    "doi": "https://doi.org/10.5281/zenodo.25169646",
-    "title": "A Sparse Trigger Is Not a Small Update: What Failure-Gated Supervision Shows About Forgetting in Continual Agent Training, Why Its Bound Counts States Where the Evidence Points to Targets, and the Dose-Matched Controls That Would Credit the Gate",
-    "url": "https://research.pranaymahendrakar.com/p/a-sparse-trigger-is-not-a-small-update"
-   },
-   {
-    "date": "2026-12-13",
-    "doi": "https://doi.org/10.5281/zenodo.25160220",
-    "title": "A Compiled Trace Is Not a Learned Algorithm: What the Single-Neuron Chain-of-Thought Theorem Establishes, Why Its Learnability Guarantee Places the Computation in the Supervision, and the Conditions Under Which It Would Explain Trained Reasoners",
-    "url": "https://research.pranaymahendrakar.com/p/a-compiled-trace-is-not-a-learned-algorithm"
    }
   ]
  }
