@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-17",
-  "github": "2026-12-17",
-  "leetcode": "2026-12-17",
-  "packages": "2026-12-17",
-  "podcast": "2026-12-17",
-  "research": "2026-12-17"
+  "blog": "2026-12-18",
+  "github": "2026-12-18",
+  "leetcode": "2026-12-18",
+  "packages": "2026-12-18",
+  "podcast": "2026-12-18",
+  "research": "2026-12-18"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-18",
+    "title": "Hot take: your training data vendor is part of your attack surface",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-your-training-data-vendor-is-part-of-your-attack-surface"
+   },
    {
     "date": "2026-12-17",
     "title": "Hot take: your agent's skills folder is the softest target in your stack",
@@ -28,11 +33,6 @@
     "date": "2026-12-13",
     "title": "Hot take: MedGemma 2 matters because the clinic is where cloud AI breaks first",
     "url": "https://pranaymahendrakar.com/blog/hot-take-medgemma-2-matters-because-the-clinic-is-where-cloud-ai-break"
-   },
-   {
-    "date": "2026-12-12",
-    "title": "Hot take: Siri's 20-a-day AI cap shows why metered intelligence is a product risk",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-siris-20-a-day-ai-cap-shows-why-metered-intelligence-is-a-pro"
    }
   ]
  },
@@ -554,7 +554,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null
    ]
   ],
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 217,
+  "count": 219,
   "latest": [
+   {
+    "date": "2026-12-18",
+    "doi": "https://doi.org/10.5281/zenodo.25362252",
+    "title": "A Calibrated Proxy Is Not a Smaller Private Run: What Zero-Shot Hyperparameter Transfer Under Differential Privacy Holds Fixed, Why Width, Batch, Budget and Data-Size Rules Each Preserve a Different Noise Ratio, and the End-to-End Accounting a Transfer Claim Owes",
+    "url": "https://research.pranaymahendrakar.com/p/a-calibrated-proxy-is-not-a-smaller-private-run"
+   },
+   {
+    "date": "2026-12-17",
+    "doi": "https://doi.org/10.5281/zenodo.25329711",
+    "title": "A Plurality Is Not the Evidence: What the Claim That Same-Model Test-Time Compute Adds No Evidence Establishes, Why It Holds for the Vote and Not for Every Reader of the Same Samples, and the Controls That Would Show an Error Is Model-Specific",
+    "url": "https://research.pranaymahendrakar.com/p/a-plurality-is-not-the-evidence"
+   },
    {
     "date": "2026-12-17",
     "doi": "https://doi.org/10.5281/zenodo.25309362",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25263610",
     "title": "A Confident Prefix Is Not an Observed Reward: What Outcome-Predictive Representations of Agent Trajectories Establish, Why a Small Bias in the Group Mean Does Not Bound the Error in the Update, and the Randomised Continuation That Would Make Early Stopping Unbiased",
     "url": "https://research.pranaymahendrakar.com/p/a-confident-prefix-is-not-an-observed-reward"
-   },
-   {
-    "date": "2026-12-16",
-    "doi": "https://doi.org/10.5281/zenodo.25259934",
-    "title": "A Briefed Auditor Is Not a Better One: What the Context Sensitivity of Automated Alignment Audits Establishes, Why Construct Cues, Scenario Realism and the Auditor-Target Pair Move an Audit Score Through Different Parties, and the Controls That Would Make an Audit Rate Mean Something",
-    "url": "https://research.pranaymahendrakar.com/p/a-briefed-auditor-is-not-a-better-one"
-   },
-   {
-    "date": "2026-12-15",
-    "doi": "https://doi.org/10.5281/zenodo.25250476",
-    "title": "A Wrong Answer Is Not a Wrong Trace: What the Finding That Incorrect Trajectories Distil Almost as Well as Correct Ones Establishes, Why Outcome Labels, Student Priors and Unequal Arms Decide How It Reads, and the Controls That Would Separate Behaviour From Knowledge",
-    "url": "https://research.pranaymahendrakar.com/p/a-wrong-answer-is-not-a-wrong-trace"
    }
   ]
  }
