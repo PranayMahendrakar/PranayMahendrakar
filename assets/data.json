@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-18",
-  "github": "2026-12-18",
-  "leetcode": "2026-12-18",
-  "packages": "2026-12-18",
+  "blog": "2026-12-19",
+  "github": "2026-12-19",
+  "leetcode": "2026-12-19",
+  "packages": "2026-12-19",
   "podcast": "2026-12-18",
-  "research": "2026-12-18"
+  "research": "2026-12-19"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-19",
+    "title": "Hot take: the open-weight debate in Washington is really about where your AI can run",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-the-open-weight-debate-in-washington-is-really-about-where-yo"
+   },
    {
     "date": "2026-12-18",
     "title": "Hot take: your training data vendor is part of your attack surface",
@@ -28,11 +33,6 @@
     "date": "2026-12-14",
     "title": "Hot take: the Second Circuit just made your training data pipeline a legal artifact",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-second-circuit-just-made-your-training-data-pipeline-a-le"
-   },
-   {
-    "date": "2026-12-13",
-    "title": "Hot take: MedGemma 2 matters because the clinic is where cloud AI breaks first",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-medgemma-2-matters-because-the-clinic-is-where-cloud-ai-break"
    }
   ]
  },
@@ -555,7 +555,7 @@
     0,
     0,
     0,
-    null
+    0
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 219,
+  "count": 221,
   "latest": [
+   {
+    "date": "2026-12-19",
+    "doi": "https://doi.org/10.5281/zenodo.25400981",
+    "title": "A Less Similar Codebase Is Not a More Diverse Ecosystem: What Era Comparisons of Open-Source Projects Show About AI-Assisted Development, Why Within-Project Nearest-Neighbour Similarity Cannot See Convergence Across Projects, and the Matched Designs That Would",
+    "url": "https://research.pranaymahendrakar.com/p/a-less-similar-codebase-is-not-a-more-diverse-ecosystem"
+   },
+   {
+    "date": "2026-12-18",
+    "doi": "https://doi.org/10.5281/zenodo.25388977",
+    "title": "A Flatter Line Is Not a Timid Forecast: What the Finding That Language Models Underestimate the Effects of Machine Learning Experiments Measures, Why One Training Run Is Itself a Forecast, and the Repeated-Seed Design That Would Price the Ceiling",
+    "url": "https://research.pranaymahendrakar.com/p/a-flatter-line-is-not-a-timid-forecast"
+   },
    {
     "date": "2026-12-18",
     "doi": "https://doi.org/10.5281/zenodo.25362252",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25309362",
     "title": "A Missed Stop Is Not a Kept Answer: What the Finding That Pruned Reasoning Models Fail to Terminate Establishes, Why Every Intervention That Makes Them Stop Estimates a Different Counterfactual, and the Readout Ladder That Would Divide the Loss Between Stopping and Reasoning",
     "url": "https://research.pranaymahendrakar.com/p/a-missed-stop-is-not-a-kept-answer"
-   },
-   {
-    "date": "2026-12-16",
-    "doi": "https://doi.org/10.5281/zenodo.25294264",
-    "title": "A Gated Bonus Is Not a Free One: What Multi-Reward Hacking Under Symmetric Aggregation Establishes, Why Group Normalisation Moves the Failure From Prompts Nobody Solves to Prompts Everybody Solves, and the Group-Type Audit That Would Price an Auxiliary Reward",
-    "url": "https://research.pranaymahendrakar.com/p/a-gated-bonus-is-not-a-free-one"
-   },
-   {
-    "date": "2026-12-16",
-    "doi": "https://doi.org/10.5281/zenodo.25263610",
-    "title": "A Confident Prefix Is Not an Observed Reward: What Outcome-Predictive Representations of Agent Trajectories Establish, Why a Small Bias in the Group Mean Does Not Bound the Error in the Update, and the Randomised Continuation That Would Make Early Stopping Unbiased",
-    "url": "https://research.pranaymahendrakar.com/p/a-confident-prefix-is-not-an-observed-reward"
    }
   ]
  }

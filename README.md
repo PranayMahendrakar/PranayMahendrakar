@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 219 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 221 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 9,167 (on GitHub in the last 12 months)"></picture></a>
@@ -38,24 +38,24 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->219<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->221<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Less Similar Codebase Is Not a More Diverse Ecosystem](https://research.pranaymahendrakar.com/p/a-less-similar-codebase-is-not-a-more-diverse-ecosystem) &mdash; [DOI](https://doi.org/10.5281/zenodo.25400981) <sub>2026-12-19</sub>
+- [A Flatter Line Is Not a Timid Forecast](https://research.pranaymahendrakar.com/p/a-flatter-line-is-not-a-timid-forecast) &mdash; [DOI](https://doi.org/10.5281/zenodo.25388977) <sub>2026-12-18</sub>
 - [A Calibrated Proxy Is Not a Smaller Private Run](https://research.pranaymahendrakar.com/p/a-calibrated-proxy-is-not-a-smaller-private-run) &mdash; [DOI](https://doi.org/10.5281/zenodo.25362252) <sub>2026-12-18</sub>
 - [A Plurality Is Not the Evidence](https://research.pranaymahendrakar.com/p/a-plurality-is-not-the-evidence) &mdash; [DOI](https://doi.org/10.5281/zenodo.25329711) <sub>2026-12-17</sub>
 - [A Missed Stop Is Not a Kept Answer](https://research.pranaymahendrakar.com/p/a-missed-stop-is-not-a-kept-answer) &mdash; [DOI](https://doi.org/10.5281/zenodo.25309362) <sub>2026-12-17</sub>
-- [A Gated Bonus Is Not a Free One](https://research.pranaymahendrakar.com/p/a-gated-bonus-is-not-a-free-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.25294264) <sub>2026-12-16</sub>
-- [A Confident Prefix Is Not an Observed Reward](https://research.pranaymahendrakar.com/p/a-confident-prefix-is-not-an-observed-reward) &mdash; [DOI](https://doi.org/10.5281/zenodo.25263610) <sub>2026-12-16</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
 
 <!-- POSTS:START -->
+- [Hot take: the open-weight debate in Washington is really about where your AI can run](https://pranaymahendrakar.com/blog/hot-take-the-open-weight-debate-in-washington-is-really-about-where-yo) <sub>2026-12-19</sub>
 - [Hot take: your training data vendor is part of your attack surface](https://pranaymahendrakar.com/blog/hot-take-your-training-data-vendor-is-part-of-your-attack-surface) <sub>2026-12-18</sub>
 - [Hot take: your agent's skills folder is the softest target in your stack](https://pranaymahendrakar.com/blog/hot-take-your-agents-skills-folder-is-the-softest-target-in-your-stack) <sub>2026-12-17</sub>
 - [Hot take: a 27B model that fits in 4 GB changes where your AI is allowed to live](https://pranaymahendrakar.com/blog/hot-take-a-27b-model-that-fits-in-4-gb-changes-where-your-ai-is-allowe) <sub>2026-12-15</sub>
 - [Hot take: the Second Circuit just made your training data pipeline a legal artifact](https://pranaymahendrakar.com/blog/hot-take-the-second-circuit-just-made-your-training-data-pipeline-a-le) <sub>2026-12-14</sub>
-- [Hot take: MedGemma 2 matters because the clinic is where cloud AI breaks first](https://pranaymahendrakar.com/blog/hot-take-medgemma-2-matters-because-the-clinic-is-where-cloud-ai-break) <sub>2026-12-13</sub>
 <!-- POSTS:END -->
 
 More at [pranaymahendrakar.com/blog](https://pranaymahendrakar.com/blog).
