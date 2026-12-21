@@ -1,11 +1,11 @@
 {
  "answered": {
-  "blog": "2026-12-20",
-  "github": "2026-12-20",
-  "leetcode": "2026-12-20",
-  "packages": "2026-12-20",
-  "podcast": "2026-12-20",
-  "research": "2026-12-20"
+  "blog": "2026-12-21",
+  "github": "2026-12-21",
+  "leetcode": "2026-12-21",
+  "packages": "2026-12-21",
+  "podcast": "2026-12-21",
+  "research": "2026-12-21"
  },
  "blog": {
   "latest": [
@@ -37,7 +37,7 @@
   ]
  },
  "github": {
-  "contributions": 9169,
+  "contributions": 9074,
   "first_sunday": "2025-12-21",
   "followers": 16,
   "languages": [
@@ -550,7 +550,7 @@
    ],
    [
     0,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 223,
+  "count": 225,
   "latest": [
+   {
+    "date": "2026-12-21",
+    "doi": "https://doi.org/10.5281/zenodo.25466553",
+    "title": "A Smaller Winner Is Not a Lost Capability: What Subtask-Level Inverse Scaling in Vision-Language Models Establishes, Why Replay Noise, Below-Chance Answer Mappings and Shared Language Backbones Account for Much of It, and the Controls That Would Make It a Property of Scale",
+    "url": "https://research.pranaymahendrakar.com/p/a-smaller-winner-is-not-a-lost-capability"
+   },
+   {
+    "date": "2026-12-20",
+    "doi": "https://doi.org/10.5281/zenodo.25454649",
+    "title": "A Matching Cell Is Not a Matched Formula: What Real-Spreadsheet Formula-Suggestion Scores Certify, Why 58.8 and 97.2 Percent Describe the Same Model, and the Equivalence, Abstention and In-Flow Tests a Suggestion Benchmark Owes",
+    "url": "https://research.pranaymahendrakar.com/p/a-matching-cell-is-not-a-matched-formula"
+   },
    {
     "date": "2026-12-20",
     "doi": "https://doi.org/10.5281/zenodo.25433288",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25400981",
     "title": "A Less Similar Codebase Is Not a More Diverse Ecosystem: What Era Comparisons of Open-Source Projects Show About AI-Assisted Development, Why Within-Project Nearest-Neighbour Similarity Cannot See Convergence Across Projects, and the Matched Designs That Would",
     "url": "https://research.pranaymahendrakar.com/p/a-less-similar-codebase-is-not-a-more-diverse-ecosystem"
-   },
-   {
-    "date": "2026-12-18",
-    "doi": "https://doi.org/10.5281/zenodo.25388977",
-    "title": "A Flatter Line Is Not a Timid Forecast: What the Finding That Language Models Underestimate the Effects of Machine Learning Experiments Measures, Why One Training Run Is Itself a Forecast, and the Repeated-Seed Design That Would Price the Ceiling",
-    "url": "https://research.pranaymahendrakar.com/p/a-flatter-line-is-not-a-timid-forecast"
-   },
-   {
-    "date": "2026-12-18",
-    "doi": "https://doi.org/10.5281/zenodo.25362252",
-    "title": "A Calibrated Proxy Is Not a Smaller Private Run: What Zero-Shot Hyperparameter Transfer Under Differential Privacy Holds Fixed, Why Width, Batch, Budget and Data-Size Rules Each Preserve a Different Noise Ratio, and the End-to-End Accounting a Transfer Claim Owes",
-    "url": "https://research.pranaymahendrakar.com/p/a-calibrated-proxy-is-not-a-smaller-private-run"
    }
   ]
  }
