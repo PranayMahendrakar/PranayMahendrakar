@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-23",
-  "github": "2026-12-23",
-  "leetcode": "2026-12-23",
-  "packages": "2026-12-23",
-  "podcast": "2026-12-23",
-  "research": "2026-12-23"
+  "blog": "2026-12-24",
+  "github": "2026-12-24",
+  "leetcode": "2026-12-24",
+  "packages": "2026-12-24",
+  "podcast": "2026-12-24",
+  "research": "2026-12-24"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-24",
+    "title": "A stealer shipped in an official AI library. Only the attacker's bugs stopped it.",
+    "url": "https://pranaymahendrakar.com/blog/a-stealer-shipped-in-an-official-ai-library-only-the-attackers-bugs-st"
+   },
    {
     "date": "2026-12-23",
     "title": "Hot take: if you fine-tuned a model, New York may want a data summary by January 1",
@@ -28,16 +33,11 @@
     "date": "2026-12-19",
     "title": "Hot take: the open-weight debate in Washington is really about where your AI can run",
     "url": "https://pranaymahendrakar.com/blog/hot-take-the-open-weight-debate-in-washington-is-really-about-where-yo"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Hot take: your training data vendor is part of your attack surface",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-your-training-data-vendor-is-part-of-your-attack-surface"
    }
   ]
  },
  "github": {
-  "contributions": 9074,
+  "contributions": 9081,
   "first_sunday": "2025-12-21",
   "followers": 16,
   "languages": [
@@ -553,7 +553,7 @@
     0,
     0,
     0,
-    null,
+    7,
     null,
     null
    ]
@@ -594,8 +594,26 @@
   ]
  },
  "research": {
-  "count": 227,
+  "count": 230,
   "latest": [
+   {
+    "date": "2026-12-24",
+    "doi": "https://doi.org/10.5281/zenodo.25584425",
+    "title": "A Flat Curve Is Not a Positional Law: What the Independent-Draft Null Shows About Speculative Acceptance in Long Chain-of-Thought, Why the Decay Reports and the Null Vary Different Quantities Under One Word, and the Contrasts That Would Assign the Loss",
+    "url": "https://research.pranaymahendrakar.com/p/a-flat-curve-is-not-a-positional-law"
+   },
+   {
+    "date": "2026-12-24",
+    "doi": "https://doi.org/10.5281/zenodo.25584174",
+    "title": "A Baseline Win Is Not a Verdict on Structure: What the Naive-RAG Result Establishes About Agentic Memory, Why Its Headline Tie Is Two Opposite Leads by Question Type, and the Demand Profile Under Which Structure Would Have to Pay",
+    "url": "https://research.pranaymahendrakar.com/p/a-baseline-win-is-not-a-verdict-on-structure"
+   },
+   {
+    "date": "2026-12-24",
+    "doi": "https://doi.org/10.5281/zenodo.25579265",
+    "title": "Matching the Full Set Is Not Matching the Teacher: What Few-Prompt On-Policy Distillation Results Measure, Why Question Choice Is Reported Both to Matter and Not to Matter, and the Budget-Resolved Design That Would Price a Training Question",
+    "url": "https://research.pranaymahendrakar.com/p/matching-the-full-set-is-not-matching-the-teacher"
+   },
    {
     "date": "2026-12-22",
     "doi": "https://doi.org/10.5281/zenodo.25508169",
@@ -607,24 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25490811",
     "title": "A Translated Question Is Not a Local One: What Cross-Lingual Confidence Results Measure, Why Translation Appears to Preserve Calibration While Native Questions Break It, and the Crossed Design That Would Separate Language, Knowledge and Difficulty",
     "url": "https://research.pranaymahendrakar.com/p/a-translated-question-is-not-a-local-one"
-   },
-   {
-    "date": "2026-12-21",
-    "doi": "https://doi.org/10.5281/zenodo.25466553",
-    "title": "A Smaller Winner Is Not a Lost Capability: What Subtask-Level Inverse Scaling in Vision-Language Models Establishes, Why Replay Noise, Below-Chance Answer Mappings and Shared Language Backbones Account for Much of It, and the Controls That Would Make It a Property of Scale",
-    "url": "https://research.pranaymahendrakar.com/p/a-smaller-winner-is-not-a-lost-capability"
-   },
-   {
-    "date": "2026-12-20",
-    "doi": "https://doi.org/10.5281/zenodo.25454649",
-    "title": "A Matching Cell Is Not a Matched Formula: What Real-Spreadsheet Formula-Suggestion Scores Certify, Why 58.8 and 97.2 Percent Describe the Same Model, and the Equivalence, Abstention and In-Flow Tests a Suggestion Benchmark Owes",
-    "url": "https://research.pranaymahendrakar.com/p/a-matching-cell-is-not-a-matched-formula"
-   },
-   {
-    "date": "2026-12-20",
-    "doi": "https://doi.org/10.5281/zenodo.25433288",
-    "title": "An Initial Rate Is Not an Onset Time: What Pre-Training Forecasts of Reward Hacking Establish, Why Exposure Names the First Exploit While Recipe and Seed Set When It Dominates, and the Declarations an Onset Forecast Owes",
-    "url": "https://research.pranaymahendrakar.com/p/an-initial-rate-is-not-an-onset-time"
    }
   ]
  }
