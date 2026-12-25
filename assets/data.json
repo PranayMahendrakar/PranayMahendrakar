@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-24",
-  "github": "2026-12-24",
-  "leetcode": "2026-12-24",
-  "packages": "2026-12-24",
-  "podcast": "2026-12-24",
-  "research": "2026-12-24"
+  "blog": "2026-12-25",
+  "github": "2026-12-25",
+  "leetcode": "2026-12-25",
+  "packages": "2026-12-25",
+  "podcast": "2026-12-25",
+  "research": "2026-12-25"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-25",
+    "title": "861 staged agent attacks went in. 17 reached a human. None was escalated.",
+    "url": "https://pranaymahendrakar.com/blog/861-staged-agent-attacks-went-in-17-reached-a-human-none-was-escalated"
+   },
    {
     "date": "2026-12-24",
     "title": "A stealer shipped in an official AI library. Only the attacker's bugs stopped it.",
@@ -28,16 +33,11 @@
     "date": "2026-12-20",
     "title": "Hot take: a 1.1-trillion-parameter open-weight model is open in license, not in practice",
     "url": "https://pranaymahendrakar.com/blog/hot-take-a-11-trillion-parameter-open-weight-model-is-open-in-license-"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Hot take: the open-weight debate in Washington is really about where your AI can run",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-the-open-weight-debate-in-washington-is-really-about-where-yo"
    }
   ]
  },
  "github": {
-  "contributions": 9081,
+  "contributions": 9088,
   "first_sunday": "2025-12-21",
   "followers": 16,
   "languages": [
@@ -553,8 +553,8 @@
     0,
     0,
     0,
-    7,
-    null,
+    14,
+    0,
     null
    ]
   ],
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 230,
+  "count": 232,
   "latest": [
+   {
+    "date": "2026-12-25",
+    "doi": "https://doi.org/10.5281/zenodo.25616724",
+    "title": "A Word Count Is Not a Provenance: What the Finding That Reinforcement Learning Rarely Coins 'Wait' Establishes, Why the Marker, the Revision and the Alarm Have Separate Histories, and the Lineage Contrasts That Would Assign a Reflective Behaviour to Its Training Stage",
+    "url": "https://research.pranaymahendrakar.com/p/a-word-count-is-not-a-provenance"
+   },
+   {
+    "date": "2026-12-24",
+    "doi": "https://doi.org/10.5281/zenodo.25603089",
+    "title": "A Speedup Is Not a Saving: What Energy Measurements of LLM Code Optimisation Establish, Why the Verdict Turns on the Baseline, the Aggregation and the Execution Count, and the Ledger That Would Price a Break-Even",
+    "url": "https://research.pranaymahendrakar.com/p/a-speedup-is-not-a-saving"
+   },
    {
     "date": "2026-12-24",
     "doi": "https://doi.org/10.5281/zenodo.25584425",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25579265",
     "title": "Matching the Full Set Is Not Matching the Teacher: What Few-Prompt On-Policy Distillation Results Measure, Why Question Choice Is Reported Both to Matter and Not to Matter, and the Budget-Resolved Design That Would Price a Training Question",
     "url": "https://research.pranaymahendrakar.com/p/matching-the-full-set-is-not-matching-the-teacher"
-   },
-   {
-    "date": "2026-12-22",
-    "doi": "https://doi.org/10.5281/zenodo.25508169",
-    "title": "A Missed Prediction Is Not a Refuted Theory: What the Seven-Theory Test of Transformer Capability Establishes, Why Ceilings, Constructions and Learnability Verdicts Need Different Refutations, and the Scoring That Would Rank Them",
-    "url": "https://research.pranaymahendrakar.com/p/a-missed-prediction-is-not-a-refuted-theory"
-   },
-   {
-    "date": "2026-12-21",
-    "doi": "https://doi.org/10.5281/zenodo.25490811",
-    "title": "A Translated Question Is Not a Local One: What Cross-Lingual Confidence Results Measure, Why Translation Appears to Preserve Calibration While Native Questions Break It, and the Crossed Design That Would Separate Language, Knowledge and Difficulty",
-    "url": "https://research.pranaymahendrakar.com/p/a-translated-question-is-not-a-local-one"
    }
   ]
  }
