@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-25",
-  "github": "2026-12-25",
-  "leetcode": "2026-12-25",
-  "packages": "2026-12-25",
-  "podcast": "2026-12-25",
-  "research": "2026-12-25"
+  "blog": "2026-12-26",
+  "github": "2026-12-26",
+  "leetcode": "2026-12-26",
+  "packages": "2026-12-26",
+  "podcast": "2026-12-26",
+  "research": "2026-12-26"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-26",
+    "title": "India's AI consultation reads like a design review most agent demos would fail",
+    "url": "https://pranaymahendrakar.com/blog/indias-ai-consultation-reads-like-a-design-review-most-agent-demos-wou"
+   },
    {
     "date": "2026-12-25",
     "title": "861 staged agent attacks went in. 17 reached a human. None was escalated.",
@@ -28,18 +33,13 @@
     "date": "2026-12-22",
     "title": "The AI agents that wrote poetry are not the scary part. The open route out is.",
     "url": "https://pranaymahendrakar.com/blog/the-ai-agents-that-wrote-poetry-are-not-the-scary-part-the-open-route-"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Hot take: a 1.1-trillion-parameter open-weight model is open in license, not in practice",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-a-11-trillion-parameter-open-weight-model-is-open-in-license-"
    }
   ]
  },
  "github": {
   "contributions": 9088,
   "first_sunday": "2025-12-21",
-  "followers": 16,
+  "followers": 17,
   "languages": [
    {
     "color": "#3572A5",
@@ -555,7 +555,7 @@
     0,
     14,
     0,
-    null
+    0
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 232,
+  "count": 234,
   "latest": [
+   {
+    "date": "2026-12-26",
+    "doi": "https://doi.org/10.5281/zenodo.25643062",
+    "title": "A Retrieval Count Has No Sign: What the Finding That Penalising Retrieved Memories Helps Agent Memory Establishes, Why Systems That Reward Recall and One That Penalises It Are Each Right About a Different Stream, and the Exposure-Split Test That Would Tell a Competitor From Evidence",
+    "url": "https://research.pranaymahendrakar.com/p/a-retrieval-count-has-no-sign"
+   },
+   {
+    "date": "2026-12-25",
+    "doi": "https://doi.org/10.5281/zenodo.25631398",
+    "title": "A Tracked State Is Not an Obeyed Constraint: What the Finding That Fine-Tuned Models Track Revoked Constraints Yet Keep Enacting Them Establishes, Why the Evidence Points to the Withdrawn Text Still in Context Rather Than to a Missing State, and the Controls That Would Tell Report From Use",
+    "url": "https://research.pranaymahendrakar.com/p/a-tracked-state-is-not-an-obeyed-constraint"
+   },
    {
     "date": "2026-12-25",
     "doi": "https://doi.org/10.5281/zenodo.25616724",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25584425",
     "title": "A Flat Curve Is Not a Positional Law: What the Independent-Draft Null Shows About Speculative Acceptance in Long Chain-of-Thought, Why the Decay Reports and the Null Vary Different Quantities Under One Word, and the Contrasts That Would Assign the Loss",
     "url": "https://research.pranaymahendrakar.com/p/a-flat-curve-is-not-a-positional-law"
-   },
-   {
-    "date": "2026-12-24",
-    "doi": "https://doi.org/10.5281/zenodo.25584174",
-    "title": "A Baseline Win Is Not a Verdict on Structure: What the Naive-RAG Result Establishes About Agentic Memory, Why Its Headline Tie Is Two Opposite Leads by Question Type, and the Demand Profile Under Which Structure Would Have to Pay",
-    "url": "https://research.pranaymahendrakar.com/p/a-baseline-win-is-not-a-verdict-on-structure"
-   },
-   {
-    "date": "2026-12-24",
-    "doi": "https://doi.org/10.5281/zenodo.25579265",
-    "title": "Matching the Full Set Is Not Matching the Teacher: What Few-Prompt On-Policy Distillation Results Measure, Why Question Choice Is Reported Both to Matter and Not to Matter, and the Budget-Resolved Design That Would Price a Training Question",
-    "url": "https://research.pranaymahendrakar.com/p/matching-the-full-set-is-not-matching-the-teacher"
    }
   ]
  }
