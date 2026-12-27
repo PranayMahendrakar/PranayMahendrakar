@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-26",
-  "github": "2026-12-26",
-  "leetcode": "2026-12-26",
-  "packages": "2026-12-26",
-  "podcast": "2026-12-26",
-  "research": "2026-12-26"
+  "blog": "2026-12-27",
+  "github": "2026-12-27",
+  "leetcode": "2026-12-27",
+  "packages": "2026-12-27",
+  "podcast": "2026-12-27",
+  "research": "2026-12-27"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-27",
+    "title": "Hot take: a machine-checked proof of the wrong definition is still wrong",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-a-machine-checked-proof-of-the-wrong-definition-is-still-wron"
+   },
    {
     "date": "2026-12-26",
     "title": "India's AI consultation reads like a design review most agent demos would fail",
@@ -28,17 +33,12 @@
     "date": "2026-12-23",
     "title": "Hot take: if you fine-tuned a model, New York may want a data summary by January 1",
     "url": "https://pranaymahendrakar.com/blog/hot-take-if-you-fine-tuned-a-model-new-york-may-want-a-data-summary-by"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "The AI agents that wrote poetry are not the scary part. The open route out is.",
-    "url": "https://pranaymahendrakar.com/blog/the-ai-agents-that-wrote-poetry-are-not-the-scary-part-the-open-route-"
    }
   ]
  },
  "github": {
   "contributions": 9088,
-  "first_sunday": "2025-12-21",
+  "first_sunday": "2025-12-28",
   "followers": 17,
   "languages": [
    {
@@ -80,15 +80,6 @@
   "repos": 1382,
   "stars": 85,
   "weeks": [
-   [
-    9,
-    13,
-    38,
-    28,
-    12,
-    19,
-    13
-   ],
    [
     22,
     12,
@@ -556,6 +547,15 @@
     14,
     0,
     0
+   ],
+   [
+    0,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 234,
+  "count": 236,
   "latest": [
+   {
+    "date": "2026-12-27",
+    "doi": "https://doi.org/10.5281/zenodo.25671064",
+    "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
+    "url": "https://research.pranaymahendrakar.com/p/a-decodable-failure-is-not-self-knowledge"
+   },
+   {
+    "date": "2026-12-26",
+    "doi": "https://doi.org/10.5281/zenodo.25658284",
+    "title": "A Reversal Is Not a Regression: What the Finding That Higher Reasoning Effort Loses Tasks Lower Effort Solved Establishes, Why Run-to-Run Churn, Resource Caps and a Second Verified Attempt Can Each Produce It, and the Test-Retest Design That Would Price an Effort Level",
+    "url": "https://research.pranaymahendrakar.com/p/a-reversal-is-not-a-regression"
+   },
    {
     "date": "2026-12-26",
     "doi": "https://doi.org/10.5281/zenodo.25643062",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25616724",
     "title": "A Word Count Is Not a Provenance: What the Finding That Reinforcement Learning Rarely Coins 'Wait' Establishes, Why the Marker, the Revision and the Alarm Have Separate Histories, and the Lineage Contrasts That Would Assign a Reflective Behaviour to Its Training Stage",
     "url": "https://research.pranaymahendrakar.com/p/a-word-count-is-not-a-provenance"
-   },
-   {
-    "date": "2026-12-24",
-    "doi": "https://doi.org/10.5281/zenodo.25603089",
-    "title": "A Speedup Is Not a Saving: What Energy Measurements of LLM Code Optimisation Establish, Why the Verdict Turns on the Baseline, the Aggregation and the Execution Count, and the Ledger That Would Price a Break-Even",
-    "url": "https://research.pranaymahendrakar.com/p/a-speedup-is-not-a-saving"
-   },
-   {
-    "date": "2026-12-24",
-    "doi": "https://doi.org/10.5281/zenodo.25584425",
-    "title": "A Flat Curve Is Not a Positional Law: What the Independent-Draft Null Shows About Speculative Acceptance in Long Chain-of-Thought, Why the Decay Reports and the Null Vary Different Quantities Under One Word, and the Contrasts That Would Assign the Loss",
-    "url": "https://research.pranaymahendrakar.com/p/a-flat-curve-is-not-a-positional-law"
    }
   ]
  }
