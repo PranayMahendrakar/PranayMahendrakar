@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-27",
-  "github": "2026-12-27",
-  "leetcode": "2026-12-27",
-  "packages": "2026-12-27",
-  "podcast": "2026-12-27",
-  "research": "2026-12-27"
+  "blog": "2026-12-28",
+  "github": "2026-12-28",
+  "leetcode": "2026-12-28",
+  "packages": "2026-12-28",
+  "podcast": "2026-12-28",
+  "research": "2026-12-28"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-28",
+    "title": "Hot take: your agent's sandbox protects your laptop, not the code inside it",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-your-agents-sandbox-protects-your-laptop-not-the-code-inside-"
+   },
    {
     "date": "2026-12-27",
     "title": "Hot take: a machine-checked proof of the wrong definition is still wrong",
@@ -28,16 +33,11 @@
     "date": "2026-12-24",
     "title": "A stealer shipped in an official AI library. Only the attacker's bugs stopped it.",
     "url": "https://pranaymahendrakar.com/blog/a-stealer-shipped-in-an-official-ai-library-only-the-attackers-bugs-st"
-   },
-   {
-    "date": "2026-12-23",
-    "title": "Hot take: if you fine-tuned a model, New York may want a data summary by January 1",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-if-you-fine-tuned-a-model-new-york-may-want-a-data-summary-by"
    }
   ]
  },
  "github": {
-  "contributions": 9088,
+  "contributions": 8956,
   "first_sunday": "2025-12-28",
   "followers": 17,
   "languages": [
@@ -550,7 +550,7 @@
    ],
    [
     0,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 236,
+  "count": 238,
   "latest": [
+   {
+    "date": "2026-12-28",
+    "doi": "https://doi.org/10.5281/zenodo.25700638",
+    "title": "A Covered Task Is Not a Solved One: What Repeated Sampling Shows About the Small-Model Gap on Terminal Tasks, Why Its Narrowing Belongs to the Probability Scale and the Oracle, and the Matched Comparisons That Would Price What Remains",
+    "url": "https://research.pranaymahendrakar.com/p/a-covered-task-is-not-a-solved-one"
+   },
+   {
+    "date": "2026-12-27",
+    "doi": "https://doi.org/10.5281/zenodo.25688324",
+    "title": "A Missing Image Is Not a Missing Reason: What the Finding That Verdict Stability Ignores Visual Grounding in Medical Vision-Language Models Establishes, Why Stability Can Track How Strongly an Answer Is Supported but Not Where the Support Came From, and the Dependence-Stratified Test a Grounding Detector Needs",
+    "url": "https://research.pranaymahendrakar.com/p/a-missing-image-is-not-a-missing-reason"
+   },
    {
     "date": "2026-12-27",
     "doi": "https://doi.org/10.5281/zenodo.25671064",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25643062",
     "title": "A Retrieval Count Has No Sign: What the Finding That Penalising Retrieved Memories Helps Agent Memory Establishes, Why Systems That Reward Recall and One That Penalises It Are Each Right About a Different Stream, and the Exposure-Split Test That Would Tell a Competitor From Evidence",
     "url": "https://research.pranaymahendrakar.com/p/a-retrieval-count-has-no-sign"
-   },
-   {
-    "date": "2026-12-25",
-    "doi": "https://doi.org/10.5281/zenodo.25631398",
-    "title": "A Tracked State Is Not an Obeyed Constraint: What the Finding That Fine-Tuned Models Track Revoked Constraints Yet Keep Enacting Them Establishes, Why the Evidence Points to the Withdrawn Text Still in Context Rather Than to a Missing State, and the Controls That Would Tell Report From Use",
-    "url": "https://research.pranaymahendrakar.com/p/a-tracked-state-is-not-an-obeyed-constraint"
-   },
-   {
-    "date": "2026-12-25",
-    "doi": "https://doi.org/10.5281/zenodo.25616724",
-    "title": "A Word Count Is Not a Provenance: What the Finding That Reinforcement Learning Rarely Coins 'Wait' Establishes, Why the Marker, the Revision and the Alarm Have Separate Histories, and the Lineage Contrasts That Would Assign a Reflective Behaviour to Its Training Stage",
-    "url": "https://research.pranaymahendrakar.com/p/a-word-count-is-not-a-provenance"
    }
   ]
  }
