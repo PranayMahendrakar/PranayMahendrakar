@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 238 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 240 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 8,956 (on GitHub in the last 12 months)"></picture></a>
@@ -38,24 +38,24 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->238<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->240<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Text-Routed Refusal Is Not an Erased Association](https://research.pranaymahendrakar.com/p/a-text-routed-refusal-is-not-an-erased-association) &mdash; [DOI](https://doi.org/10.5281/zenodo.25733258) <sub>2026-12-29</sub>
+- [A Confident Recommendation Is Not a Checked One](https://research.pranaymahendrakar.com/p/a-confident-recommendation-is-not-a-checked-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.25720366) <sub>2026-12-28</sub>
 - [A Covered Task Is Not a Solved One](https://research.pranaymahendrakar.com/p/a-covered-task-is-not-a-solved-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.25700638) <sub>2026-12-28</sub>
 - [A Missing Image Is Not a Missing Reason](https://research.pranaymahendrakar.com/p/a-missing-image-is-not-a-missing-reason) &mdash; [DOI](https://doi.org/10.5281/zenodo.25688324) <sub>2026-12-27</sub>
 - [A Decodable Failure Is Not Self-Knowledge](https://research.pranaymahendrakar.com/p/a-decodable-failure-is-not-self-knowledge) &mdash; [DOI](https://doi.org/10.5281/zenodo.25671064) <sub>2026-12-27</sub>
-- [A Reversal Is Not a Regression](https://research.pranaymahendrakar.com/p/a-reversal-is-not-a-regression) &mdash; [DOI](https://doi.org/10.5281/zenodo.25658284) <sub>2026-12-26</sub>
-- [A Retrieval Count Has No Sign](https://research.pranaymahendrakar.com/p/a-retrieval-count-has-no-sign) &mdash; [DOI](https://doi.org/10.5281/zenodo.25643062) <sub>2026-12-26</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
 
 <!-- POSTS:START -->
+- [Hot take: your AI desktop app is an endpoint agent, so review it like one](https://pranaymahendrakar.com/blog/hot-take-your-ai-desktop-app-is-an-endpoint-agent-so-review-it-like-on) <sub>2026-12-29</sub>
 - [Hot take: your agent's sandbox protects your laptop, not the code inside it](https://pranaymahendrakar.com/blog/hot-take-your-agents-sandbox-protects-your-laptop-not-the-code-inside-) <sub>2026-12-28</sub>
 - [Hot take: a machine-checked proof of the wrong definition is still wrong](https://pranaymahendrakar.com/blog/hot-take-a-machine-checked-proof-of-the-wrong-definition-is-still-wron) <sub>2026-12-27</sub>
 - [India's AI consultation reads like a design review most agent demos would fail](https://pranaymahendrakar.com/blog/indias-ai-consultation-reads-like-a-design-review-most-agent-demos-wou) <sub>2026-12-26</sub>
 - [861 staged agent attacks went in. 17 reached a human. None was escalated.](https://pranaymahendrakar.com/blog/861-staged-agent-attacks-went-in-17-reached-a-human-none-was-escalated) <sub>2026-12-25</sub>
-- [A stealer shipped in an official AI library. Only the attacker's bugs stopped it.](https://pranaymahendrakar.com/blog/a-stealer-shipped-in-an-official-ai-library-only-the-attackers-bugs-st) <sub>2026-12-24</sub>
 <!-- POSTS:END -->
 
 More at [pranaymahendrakar.com/blog](https://pranaymahendrakar.com/blog).

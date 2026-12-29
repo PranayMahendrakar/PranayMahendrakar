@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-28",
-  "github": "2026-12-28",
-  "leetcode": "2026-12-28",
-  "packages": "2026-12-28",
-  "podcast": "2026-12-28",
-  "research": "2026-12-28"
+  "blog": "2026-12-29",
+  "github": "2026-12-29",
+  "leetcode": "2026-12-29",
+  "packages": "2026-12-29",
+  "podcast": "2026-12-29",
+  "research": "2026-12-29"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-29",
+    "title": "Hot take: your AI desktop app is an endpoint agent, so review it like one",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-your-ai-desktop-app-is-an-endpoint-agent-so-review-it-like-on"
+   },
    {
     "date": "2026-12-28",
     "title": "Hot take: your agent's sandbox protects your laptop, not the code inside it",
@@ -28,11 +33,6 @@
     "date": "2026-12-25",
     "title": "861 staged agent attacks went in. 17 reached a human. None was escalated.",
     "url": "https://pranaymahendrakar.com/blog/861-staged-agent-attacks-went-in-17-reached-a-human-none-was-escalated"
-   },
-   {
-    "date": "2026-12-24",
-    "title": "A stealer shipped in an official AI library. Only the attacker's bugs stopped it.",
-    "url": "https://pranaymahendrakar.com/blog/a-stealer-shipped-in-an-official-ai-library-only-the-attackers-bugs-st"
    }
   ]
  },
@@ -551,7 +551,7 @@
    [
     0,
     0,
-    null,
+    0,
     null,
     null,
     null,
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 238,
+  "count": 240,
   "latest": [
+   {
+    "date": "2026-12-29",
+    "doi": "https://doi.org/10.5281/zenodo.25733258",
+    "title": "A Text-Routed Refusal Is Not an Erased Association: What Modality Routing Shows About Vision-Language Model Unlearning, Why the Advantage of Words Tracks Where Refusal Lives, and the Content-Matched Controls That Would Credit the Route",
+    "url": "https://research.pranaymahendrakar.com/p/a-text-routed-refusal-is-not-an-erased-association"
+   },
+   {
+    "date": "2026-12-28",
+    "doi": "https://doi.org/10.5281/zenodo.25720366",
+    "title": "A Confident Recommendation Is Not a Checked One: What BlindToChange Shows About Proactive Verification in Search Agents, Why Its Probes Select the Beliefs That Confidence-Gated Search Is Built to Skip, and the Base-Rate Controls That Would Separate Under-Checking From Thrift",
+    "url": "https://research.pranaymahendrakar.com/p/a-confident-recommendation-is-not-a-checked-one"
+   },
    {
     "date": "2026-12-28",
     "doi": "https://doi.org/10.5281/zenodo.25700638",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25671064",
     "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
     "url": "https://research.pranaymahendrakar.com/p/a-decodable-failure-is-not-self-knowledge"
-   },
-   {
-    "date": "2026-12-26",
-    "doi": "https://doi.org/10.5281/zenodo.25658284",
-    "title": "A Reversal Is Not a Regression: What the Finding That Higher Reasoning Effort Loses Tasks Lower Effort Solved Establishes, Why Run-to-Run Churn, Resource Caps and a Second Verified Attempt Can Each Produce It, and the Test-Retest Design That Would Price an Effort Level",
-    "url": "https://research.pranaymahendrakar.com/p/a-reversal-is-not-a-regression"
-   },
-   {
-    "date": "2026-12-26",
-    "doi": "https://doi.org/10.5281/zenodo.25643062",
-    "title": "A Retrieval Count Has No Sign: What the Finding That Penalising Retrieved Memories Helps Agent Memory Establishes, Why Systems That Reward Recall and One That Penalises It Are Each Right About a Different Stream, and the Exposure-Split Test That Would Tell a Competitor From Evidence",
-    "url": "https://research.pranaymahendrakar.com/p/a-retrieval-count-has-no-sign"
    }
   ]
  }
