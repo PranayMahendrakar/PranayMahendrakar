@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-29",
-  "github": "2026-12-29",
-  "leetcode": "2026-12-29",
-  "packages": "2026-12-29",
-  "podcast": "2026-12-29",
-  "research": "2026-12-29"
+  "blog": "2026-12-30",
+  "github": "2026-12-30",
+  "leetcode": "2026-12-30",
+  "packages": "2026-12-30",
+  "podcast": "2026-12-30",
+  "research": "2026-12-30"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-30",
+    "title": "Hot take: your model ID is a dependency with an expiry date. Some expire January 14.",
+    "url": "https://pranaymahendrakar.com/blog/hot-take-your-model-id-is-a-dependency-with-an-expiry-date-some-expire"
+   },
    {
     "date": "2026-12-29",
     "title": "Hot take: your AI desktop app is an endpoint agent, so review it like one",
@@ -28,11 +33,6 @@
     "date": "2026-12-26",
     "title": "India's AI consultation reads like a design review most agent demos would fail",
     "url": "https://pranaymahendrakar.com/blog/indias-ai-consultation-reads-like-a-design-review-most-agent-demos-wou"
-   },
-   {
-    "date": "2026-12-25",
-    "title": "861 staged agent attacks went in. 17 reached a human. None was escalated.",
-    "url": "https://pranaymahendrakar.com/blog/861-staged-agent-attacks-went-in-17-reached-a-human-none-was-escalated"
    }
   ]
  },
@@ -552,7 +552,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null,
     null,
     null
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 240,
+  "count": 242,
   "latest": [
+   {
+    "date": "2026-12-30",
+    "doi": "https://doi.org/10.5281/zenodo.25772662",
+    "title": "A Restored Strategy Is Not a Restored Solver: What Reasoning-Strategy Collapse Under Easy-to-Hard Shift Shows About RLVR Generalisation, Why Selection, Execution, Pricing and Decoding Predict the Same Table, and the Choice/No-Choice Test That Would Separate Them",
+    "url": "https://research.pranaymahendrakar.com/p/a-restored-strategy-is-not-a-restored-solver"
+   },
+   {
+    "date": "2026-12-29",
+    "doi": "https://doi.org/10.5281/zenodo.25756655",
+    "title": "A Longer Teacher Trace Is Not a Longer Horizon: What the Phase-Transition Theory of Chain-of-Thought Supervision Establishes, Why Identifiability and Inductive Bias Rather Than Trace Length Decide Which Overthinking Appears, and the Measurements That Would Carry It to Language Models",
+    "url": "https://research.pranaymahendrakar.com/p/a-longer-teacher-trace-is-not-a-longer-horizon"
+   },
    {
     "date": "2026-12-29",
     "doi": "https://doi.org/10.5281/zenodo.25733258",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25700638",
     "title": "A Covered Task Is Not a Solved One: What Repeated Sampling Shows About the Small-Model Gap on Terminal Tasks, Why Its Narrowing Belongs to the Probability Scale and the Oracle, and the Matched Comparisons That Would Price What Remains",
     "url": "https://research.pranaymahendrakar.com/p/a-covered-task-is-not-a-solved-one"
-   },
-   {
-    "date": "2026-12-27",
-    "doi": "https://doi.org/10.5281/zenodo.25688324",
-    "title": "A Missing Image Is Not a Missing Reason: What the Finding That Verdict Stability Ignores Visual Grounding in Medical Vision-Language Models Establishes, Why Stability Can Track How Strongly an Answer Is Supported but Not Where the Support Came From, and the Dependence-Stratified Test a Grounding Detector Needs",
-    "url": "https://research.pranaymahendrakar.com/p/a-missing-image-is-not-a-missing-reason"
-   },
-   {
-    "date": "2026-12-27",
-    "doi": "https://doi.org/10.5281/zenodo.25671064",
-    "title": "A Decodable Failure Is Not Self-Knowledge: What Linear Probes on Frozen Feed-Forward 3D Reconstruction Models Establish About Pose-Failure Awareness, Why Pair Difficulty and Geometric Conditioning Can Open the Same Gap Over Native Confidence, and the Cross-Model Test That Would Make the Signal the Model's Own",
-    "url": "https://research.pranaymahendrakar.com/p/a-decodable-failure-is-not-self-knowledge"
    }
   ]
  }
