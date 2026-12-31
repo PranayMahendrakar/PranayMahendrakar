@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-30",
-  "github": "2026-12-30",
-  "leetcode": "2026-12-30",
-  "packages": "2026-12-30",
-  "podcast": "2026-12-30",
-  "research": "2026-12-30"
+  "blog": "2026-12-31",
+  "github": "2026-12-31",
+  "leetcode": "2026-12-31",
+  "packages": "2026-12-31",
+  "podcast": "2026-12-31",
+  "research": "2026-12-31"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2026-12-31",
+    "title": "Colorado's AI decision law starts tomorrow. The AG can't enforce it yet. Build for it anyway.",
+    "url": "https://pranaymahendrakar.com/blog/colorados-ai-decision-law-starts-tomorrow-the-ag-cant-enforce-it-yet-b"
+   },
    {
     "date": "2026-12-30",
     "title": "Hot take: your model ID is a dependency with an expiry date. Some expire January 14.",
@@ -28,11 +33,6 @@
     "date": "2026-12-27",
     "title": "Hot take: a machine-checked proof of the wrong definition is still wrong",
     "url": "https://pranaymahendrakar.com/blog/hot-take-a-machine-checked-proof-of-the-wrong-definition-is-still-wron"
-   },
-   {
-    "date": "2026-12-26",
-    "title": "India's AI consultation reads like a design review most agent demos would fail",
-    "url": "https://pranaymahendrakar.com/blog/indias-ai-consultation-reads-like-a-design-review-most-agent-demos-wou"
    }
   ]
  },
@@ -553,7 +553,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null,
     null
    ]
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 242,
+  "count": 244,
   "latest": [
+   {
+    "date": "2026-12-31",
+    "doi": "https://doi.org/10.5281/zenodo.25815550",
+    "title": "A Flipped User Is Not a Partial Drift: What the Selective-Forgetting Result for Preference Bandits Establishes, Why a Rank-One Injection Along Observed Features Is Barely More Selective Than a Uniform Discount, and the Drift Protocol That Would Test Partial Stationarity",
+    "url": "https://research.pranaymahendrakar.com/p/a-flipped-user-is-not-a-partial-drift"
+   },
+   {
+    "date": "2026-12-30",
+    "doi": "https://doi.org/10.5281/zenodo.25794299",
+    "title": "A Distance Is Not a Difficulty: What Train-Test Wasserstein Distances Say About Out-of-Distribution Error, Why the Distance That Tracked Error in an Alloy Benchmark Is Close to the Error of a Model That Ignores Its Inputs, and the Dose-Response Test a Severity Metric Owes",
+    "url": "https://research.pranaymahendrakar.com/p/a-distance-is-not-a-difficulty"
+   },
    {
     "date": "2026-12-30",
     "doi": "https://doi.org/10.5281/zenodo.25772662",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25733258",
     "title": "A Text-Routed Refusal Is Not an Erased Association: What Modality Routing Shows About Vision-Language Model Unlearning, Why the Advantage of Words Tracks Where Refusal Lives, and the Content-Matched Controls That Would Credit the Route",
     "url": "https://research.pranaymahendrakar.com/p/a-text-routed-refusal-is-not-an-erased-association"
-   },
-   {
-    "date": "2026-12-28",
-    "doi": "https://doi.org/10.5281/zenodo.25720366",
-    "title": "A Confident Recommendation Is Not a Checked One: What BlindToChange Shows About Proactive Verification in Search Agents, Why Its Probes Select the Beliefs That Confidence-Gated Search Is Built to Skip, and the Base-Rate Controls That Would Separate Under-Checking From Thrift",
-    "url": "https://research.pranaymahendrakar.com/p/a-confident-recommendation-is-not-a-checked-one"
-   },
-   {
-    "date": "2026-12-28",
-    "doi": "https://doi.org/10.5281/zenodo.25700638",
-    "title": "A Covered Task Is Not a Solved One: What Repeated Sampling Shows About the Small-Model Gap on Terminal Tasks, Why Its Narrowing Belongs to the Probability Scale and the Oracle, and the Matched Comparisons That Would Price What Remains",
-    "url": "https://research.pranaymahendrakar.com/p/a-covered-task-is-not-a-solved-one"
    }
   ]
  }
