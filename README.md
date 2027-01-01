@@ -24,7 +24,7 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 <!-- TILES:START -->
 <p align="center">
-  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 244 (open access, each with a DOI)"></picture></a>
+  <a href="https://research.pranaymahendrakar.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-papers-dark.svg" width="32%" alt="Research papers: 246 (open access, each with a DOI)"></picture></a>
   <a href="https://github.com/PranayMahendrakar?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-repos-dark.svg" width="32%" alt="Public repositories: 1,382 (on GitHub)"></picture></a>
   <a href="https://leetcode.com/u/PranayMahendrakar/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-leetcode-dark.svg" width="32%" alt="LeetCode solved: 3,288 (839 easy / 1,663 medium / 786 hard)"></picture></a>
   <a href="https://github.com/PranayMahendrakar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-light.svg"><img src="https://raw.githubusercontent.com/PranayMahendrakar/PranayMahendrakar/main/assets/tile-contributions-dark.svg" width="32%" alt="Contributions: 8,956 (on GitHub in the last 12 months)"></picture></a>
@@ -38,24 +38,24 @@ Pranay Mahendrakar is an Indian AI specialist and LLM engineer based in Bengalur
 
 ## Latest research
 
-Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->244<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
+Open access, each with a permanent DOI. All <!-- PAPER-COUNT:START -->246<!-- PAPER-COUNT:END --> papers are at [research.pranaymahendrakar.com](https://research.pranaymahendrakar.com/).
 
 <!-- PAPERS:START -->
+- [A Checked Verdict Is Not a Held One](https://research.pranaymahendrakar.com/p/a-checked-verdict-is-not-a-held-one) &mdash; [DOI](https://doi.org/10.5281/zenodo.25853431) <sub>2027-01-01</sub>
+- [A Learned Address Is Not a Faster Write](https://research.pranaymahendrakar.com/p/a-learned-address-is-not-a-faster-write) &mdash; [DOI](https://doi.org/10.5281/zenodo.25835542) <sub>2026-12-31</sub>
 - [A Flipped User Is Not a Partial Drift](https://research.pranaymahendrakar.com/p/a-flipped-user-is-not-a-partial-drift) &mdash; [DOI](https://doi.org/10.5281/zenodo.25815550) <sub>2026-12-31</sub>
 - [A Distance Is Not a Difficulty](https://research.pranaymahendrakar.com/p/a-distance-is-not-a-difficulty) &mdash; [DOI](https://doi.org/10.5281/zenodo.25794299) <sub>2026-12-30</sub>
 - [A Restored Strategy Is Not a Restored Solver](https://research.pranaymahendrakar.com/p/a-restored-strategy-is-not-a-restored-solver) &mdash; [DOI](https://doi.org/10.5281/zenodo.25772662) <sub>2026-12-30</sub>
-- [A Longer Teacher Trace Is Not a Longer Horizon](https://research.pranaymahendrakar.com/p/a-longer-teacher-trace-is-not-a-longer-horizon) &mdash; [DOI](https://doi.org/10.5281/zenodo.25756655) <sub>2026-12-29</sub>
-- [A Text-Routed Refusal Is Not an Erased Association](https://research.pranaymahendrakar.com/p/a-text-routed-refusal-is-not-an-erased-association) &mdash; [DOI](https://doi.org/10.5281/zenodo.25733258) <sub>2026-12-29</sub>
 <!-- PAPERS:END -->
 
 ## Latest writing
 
 <!-- POSTS:START -->
+- [California now makes big platforms read AI provenance. Will yours survive the trip?](https://pranaymahendrakar.com/blog/california-now-makes-big-platforms-read-ai-provenance-will-yours-survi) <sub>2027-01-01</sub>
 - [Colorado's AI decision law starts tomorrow. The AG can't enforce it yet. Build for it anyway.](https://pranaymahendrakar.com/blog/colorados-ai-decision-law-starts-tomorrow-the-ag-cant-enforce-it-yet-b) <sub>2026-12-31</sub>
 - [Hot take: your model ID is a dependency with an expiry date. Some expire January 14.](https://pranaymahendrakar.com/blog/hot-take-your-model-id-is-a-dependency-with-an-expiry-date-some-expire) <sub>2026-12-30</sub>
 - [Hot take: your AI desktop app is an endpoint agent, so review it like one](https://pranaymahendrakar.com/blog/hot-take-your-ai-desktop-app-is-an-endpoint-agent-so-review-it-like-on) <sub>2026-12-29</sub>
 - [Hot take: your agent's sandbox protects your laptop, not the code inside it](https://pranaymahendrakar.com/blog/hot-take-your-agents-sandbox-protects-your-laptop-not-the-code-inside-) <sub>2026-12-28</sub>
-- [Hot take: a machine-checked proof of the wrong definition is still wrong](https://pranaymahendrakar.com/blog/hot-take-a-machine-checked-proof-of-the-wrong-definition-is-still-wron) <sub>2026-12-27</sub>
 <!-- POSTS:END -->
 
 More at [pranaymahendrakar.com/blog](https://pranaymahendrakar.com/blog).

@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2026-12-31",
-  "github": "2026-12-31",
-  "leetcode": "2026-12-31",
-  "packages": "2026-12-31",
-  "podcast": "2026-12-31",
-  "research": "2026-12-31"
+  "blog": "2027-01-01",
+  "github": "2027-01-01",
+  "leetcode": "2027-01-01",
+  "packages": "2027-01-01",
+  "podcast": "2027-01-01",
+  "research": "2027-01-01"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2027-01-01",
+    "title": "California now makes big platforms read AI provenance. Will yours survive the trip?",
+    "url": "https://pranaymahendrakar.com/blog/california-now-makes-big-platforms-read-ai-provenance-will-yours-survi"
+   },
    {
     "date": "2026-12-31",
     "title": "Colorado's AI decision law starts tomorrow. The AG can't enforce it yet. Build for it anyway.",
@@ -28,11 +33,6 @@
     "date": "2026-12-28",
     "title": "Hot take: your agent's sandbox protects your laptop, not the code inside it",
     "url": "https://pranaymahendrakar.com/blog/hot-take-your-agents-sandbox-protects-your-laptop-not-the-code-inside-"
-   },
-   {
-    "date": "2026-12-27",
-    "title": "Hot take: a machine-checked proof of the wrong definition is still wrong",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-a-machine-checked-proof-of-the-wrong-definition-is-still-wron"
    }
   ]
  },
@@ -554,7 +554,7 @@
     0,
     0,
     0,
-    null,
+    0,
     null
    ]
   ],
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 244,
+  "count": 246,
   "latest": [
+   {
+    "date": "2027-01-01",
+    "doi": "https://doi.org/10.5281/zenodo.25853431",
+    "title": "A Checked Verdict Is Not a Held One: What a False Pre-Screening Note Shows About Tool-Using Language-Model Judges, Why 'Not Immune' Does Not Establish 'Not Protected', and the Blind-First Protocol That Would Price What Grounding Buys",
+    "url": "https://research.pranaymahendrakar.com/p/a-checked-verdict-is-not-a-held-one"
+   },
+   {
+    "date": "2026-12-31",
+    "doi": "https://doi.org/10.5281/zenodo.25835542",
+    "title": "A Learned Address Is Not a Faster Write: What Meta-Memorisation Explains About Why Larger Transformers Memorise in Fewer Repetitions, Why Plasticity Loss and Knowledge-Acquisition Decay Point the Other Way, and the Controls That Would Separate Addressing, Storage and Step Size",
+    "url": "https://research.pranaymahendrakar.com/p/a-learned-address-is-not-a-faster-write"
+   },
    {
     "date": "2026-12-31",
     "doi": "https://doi.org/10.5281/zenodo.25815550",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25772662",
     "title": "A Restored Strategy Is Not a Restored Solver: What Reasoning-Strategy Collapse Under Easy-to-Hard Shift Shows About RLVR Generalisation, Why Selection, Execution, Pricing and Decoding Predict the Same Table, and the Choice/No-Choice Test That Would Separate Them",
     "url": "https://research.pranaymahendrakar.com/p/a-restored-strategy-is-not-a-restored-solver"
-   },
-   {
-    "date": "2026-12-29",
-    "doi": "https://doi.org/10.5281/zenodo.25756655",
-    "title": "A Longer Teacher Trace Is Not a Longer Horizon: What the Phase-Transition Theory of Chain-of-Thought Supervision Establishes, Why Identifiability and Inductive Bias Rather Than Trace Length Decide Which Overthinking Appears, and the Measurements That Would Carry It to Language Models",
-    "url": "https://research.pranaymahendrakar.com/p/a-longer-teacher-trace-is-not-a-longer-horizon"
-   },
-   {
-    "date": "2026-12-29",
-    "doi": "https://doi.org/10.5281/zenodo.25733258",
-    "title": "A Text-Routed Refusal Is Not an Erased Association: What Modality Routing Shows About Vision-Language Model Unlearning, Why the Advantage of Words Tracks Where Refusal Lives, and the Content-Matched Controls That Would Credit the Route",
-    "url": "https://research.pranaymahendrakar.com/p/a-text-routed-refusal-is-not-an-erased-association"
    }
   ]
  }
