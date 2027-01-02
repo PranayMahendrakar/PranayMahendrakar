@@ -1,14 +1,19 @@
 {
  "answered": {
-  "blog": "2027-01-01",
-  "github": "2027-01-01",
-  "leetcode": "2027-01-01",
-  "packages": "2027-01-01",
-  "podcast": "2027-01-01",
-  "research": "2027-01-01"
+  "blog": "2027-01-02",
+  "github": "2027-01-02",
+  "leetcode": "2027-01-02",
+  "packages": "2027-01-02",
+  "podcast": "2027-01-02",
+  "research": "2027-01-02"
  },
  "blog": {
   "latest": [
+   {
+    "date": "2027-01-02",
+    "title": "Your chatbot may now have to say it isn't human. In Washington, more than once.",
+    "url": "https://pranaymahendrakar.com/blog/your-chatbot-may-now-have-to-say-it-isnt-human-in-washington-more-than"
+   },
    {
     "date": "2027-01-01",
     "title": "California now makes big platforms read AI provenance. Will yours survive the trip?",
@@ -28,11 +33,6 @@
     "date": "2026-12-29",
     "title": "Hot take: your AI desktop app is an endpoint agent, so review it like one",
     "url": "https://pranaymahendrakar.com/blog/hot-take-your-ai-desktop-app-is-an-endpoint-agent-so-review-it-like-on"
-   },
-   {
-    "date": "2026-12-28",
-    "title": "Hot take: your agent's sandbox protects your laptop, not the code inside it",
-    "url": "https://pranaymahendrakar.com/blog/hot-take-your-agents-sandbox-protects-your-laptop-not-the-code-inside-"
    }
   ]
  },
@@ -555,7 +555,7 @@
     0,
     0,
     0,
-    null
+    0
    ]
   ],
   "with_language": 1315
@@ -594,8 +594,20 @@
   ]
  },
  "research": {
-  "count": 246,
+  "count": 248,
   "latest": [
+   {
+    "date": "2027-01-02",
+    "doi": "https://doi.org/10.5281/zenodo.25883635",
+    "title": "A Flagged Image Is Not a Generated One: What Dataset-Intake Screening of Synthetic Chest Radiographs Establishes, Why an Origin Check Calibrated at One Hospital Also Detects Hospitals, and What a Provenance Record Must Itself Withstand",
+    "url": "https://research.pranaymahendrakar.com/p/a-flagged-image-is-not-a-generated-one"
+   },
+   {
+    "date": "2027-01-01",
+    "doi": "https://doi.org/10.5281/zenodo.25868436",
+    "title": "A Named Variable Is Also a Reasoning Step: What the Finding That Distilled Agents Can Drop Their Teacher's Thoughts Establishes, Why the Disclosure Account Travels With Task, Format and Thought Provenance, and the Controls That Would Isolate It",
+    "url": "https://research.pranaymahendrakar.com/p/a-named-variable-is-also-a-reasoning-step"
+   },
    {
     "date": "2027-01-01",
     "doi": "https://doi.org/10.5281/zenodo.25853431",
@@ -613,18 +625,6 @@
     "doi": "https://doi.org/10.5281/zenodo.25815550",
     "title": "A Flipped User Is Not a Partial Drift: What the Selective-Forgetting Result for Preference Bandits Establishes, Why a Rank-One Injection Along Observed Features Is Barely More Selective Than a Uniform Discount, and the Drift Protocol That Would Test Partial Stationarity",
     "url": "https://research.pranaymahendrakar.com/p/a-flipped-user-is-not-a-partial-drift"
-   },
-   {
-    "date": "2026-12-30",
-    "doi": "https://doi.org/10.5281/zenodo.25794299",
-    "title": "A Distance Is Not a Difficulty: What Train-Test Wasserstein Distances Say About Out-of-Distribution Error, Why the Distance That Tracked Error in an Alloy Benchmark Is Close to the Error of a Model That Ignores Its Inputs, and the Dose-Response Test a Severity Metric Owes",
-    "url": "https://research.pranaymahendrakar.com/p/a-distance-is-not-a-difficulty"
-   },
-   {
-    "date": "2026-12-30",
-    "doi": "https://doi.org/10.5281/zenodo.25772662",
-    "title": "A Restored Strategy Is Not a Restored Solver: What Reasoning-Strategy Collapse Under Easy-to-Hard Shift Shows About RLVR Generalisation, Why Selection, Execution, Pricing and Decoding Predict the Same Table, and the Choice/No-Choice Test That Would Separate Them",
-    "url": "https://research.pranaymahendrakar.com/p/a-restored-strategy-is-not-a-restored-solver"
    }
   ]
  }
